@@ -1,5 +1,26 @@
 # Task handoff
 
+## AIN-379 root CI dependency installation (2026-11-29)
+
+Owner confirmed checkout token repaired; main run46269637774 now fails TS2307 in
+four root verification scripts importing EnsuredNetwork/node_modules/playwright.
+Required AIN-379 scope: restore release-parity on main and rerun root pointer PRs.
+Fresh Jira: In Progress, no children/linked dependencies. Feature implementation,
+feature merges and docs-only PRs are outside this CI repair.
+
+Fix dfd0211 adds the existing Network root package's locked `npm ci --ignore-scripts`
+before its frontend install in `.github/workflows/pipeline-parity.yml`. No package
+publication, compiler exclusions, secrets or submodule revisions changed.
+Fresh /tmp/ain379-root-fix: all five workflow installs PASS; packages:check,
+workspace:check (TypeScript/ESLint/Prettier), pipeline:test-gate (7/7), and
+pipeline:verify (registry archives + component policy) PASS. Local Node24.20;
+GitHub runner Node22.14 remains the authoritative CI verification.
+
+Next: verify fix PR CI, merge only the CI repair, verify main and propagate the
+workflow-only commit to open pointer PRs before rerunning them. No deployment or
+database/UI change. Overall AIN-379 remains incomplete until those CI steps finish.
+Evidence lives in the owner's workspace `output/ain-379/` and Jira AIN-379.
+
 Navigation aid, not evidence. Reconcile with Jira and current code before resuming (see
 [AGENTS.md](AGENTS.md)). Session history and evidence from 2026-11-03 to 2026-11-18 are in
 [docs/history/task-handoff-archive-2026-11.md](docs/history/task-handoff-archive-2026-11.md).
