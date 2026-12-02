@@ -1,5 +1,34 @@
 # Task handoff
 
+## AIN-234 all-subtask completion checkpoint (2026-12-02; incomplete)
+
+Owner objective: complete ALL AIN-234 subtasks. Fresh Jira audit found28 children;
+14 are now Done and14 remain open. Scope, dependency order and exclusions:
+[task-evidence/AIN-234/scope.md](task-evidence/AIN-234/scope.md).
+
+Closed after refreshed evidence: AIN-368 (PM-approved optionB linked from merged
+Feedback6), AIN-494 (independent Review, merged Shared9 CI and18/18 fresh tests),
+AIN-423 (Design D1 + FormSection matches, Review12034, merged XDS54 and six
+readable Jira image attachments). These closures do not imply parent delivery.
+
+AIN-495 consumer compatibility: API PR68,23add77, based on sprint29acdd1 containing
+fetched main. Expands legacy registry keys before full-path guards, retains keys,
+logs unmatched declarations; no stored configuration rewrite. npm format/check/build
+pass; unchanged route20 + unit5 pass on both released Shared0.3.0 and pending local
+Shared47d3316. Required CI46932578167 PASS:147 submissions+6CRUD+25registry=178tests,0failures;
+merge-gate PASS. PR68 merged into sprint atcfc0a12. No shared dependency version bump.
+Worktree:/private/tmp/ain234-api-20261202. Evidence logs and live snapshots remain
+in workspace output/ain-234-completion. Existing workspace changes preserved.
+
+Remaining child keys:248,250,251,252,253,254,255,256,257,259,266,267,273,495.
+Backend chain248/273/267→250→251/257; components/release feed252/253/254;255 last.
+Required dependencies and PM comment amendments stay in scope. Shared/XDS/Constants
+publication, production registry audit, shared migrations and deployment retain
+existing authority. Aggregates stay draft until full committed acceptance passes.
+Next:continue backend chain and required independent Test/Design gates; API68
+is sprint-integrated, not main-delivered. Production registry audit remains outstanding. No package release, default delivery or deployment claimed.
+
+
 ## Open PR reconciliation (2026-12-02; in progress)
 
 Owner requested completion of all open PRs, conflicts first. Fresh root inventory
