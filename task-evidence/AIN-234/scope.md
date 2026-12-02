@@ -79,3 +79,5 @@ Fresh remaining gates:267 needs published266 compiler plus independent Test gate
 11783 revalidation/restore and11357 detached notices.251/257 downstream.273 latest
 PM11976 makes merged-head required CI authoritative; default delivery still separate.
 No required child or dependent acceptance was dropped from scope.
+
+Final API integration: PR69 merged7959efe (CI46941416616,215 tests); PR70 merged7f20d797 (combined CI46943172765,267 tests). Root127 pins7f20d797 for consumer verification. AIN-248 Done;15/28 parent children Done. No default delivery/deployment.

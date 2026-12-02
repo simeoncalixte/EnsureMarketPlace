@@ -16,17 +16,19 @@ sprint-based features. Existing workspace changes preserved.
   PR69 merged into sprint at7959efe7beabad9abafd046c5a81487423274e6f; AIN-248 Done.
   Migration20261202010000 only applied to disposable PostgreSQL. Rollback before use;
   after use preserve history. No shared migration/deployment/default delivery.
-- AIN-306: API PR70 atbda327b, feature/AIN-306-bound-contracts,
+- AIN-306: API PR70 final head7323cb3, feature/AIN-306-bound-contracts,
   /private/tmp/ain306-api-20261202. GET /api/underwriting/bound-contracts and /counts,
   tenant-scoped, PM11556 inclusive expiration dates, recorded exact monetary strings,
   undated counts, stable keyset pagination.49 unchanged acceptance+3HTTP tests pass;
   npm check/build pass. Initial CI46941232526 PASS:230 tests and merge-gate.
   Integrated sprint7959efe; resolved only CI workflow conflict retaining both suites.
-  Combined static/build and93 targeted tests PASS; final combined CI pending.
+  Combined static/build and93 targeted tests PASS. Exact-head CI46943172765 PASS:
+  151 submissions+6CRUD+49bound+36shape+25registry=267 tests, merge-gate PASS.
+  PR70 merged into sprint at7f20d797cf8838b5938d6f6ff9a72938396902be.
   No migration; AIN-296 UI remains separate.
 
-Jira progress comments12055/12056. Full remaining AIN-234 map is unchanged until
-integration evidence is reconciled. AIN-267 explicitly awaits AIN-266 published
+Jira progress comments12055/12056; AIN-248 completion recorded after integration.
+Fresh parent audit:15 of28 children Done,13 open; AIN-306 is separate added scope. AIN-267 explicitly awaits AIN-266 published
 compiler and independent Test gate (PM10948). AIN-250 awaits248/273 and Test gate,
 including PM11783 restore/revalidation and11357 detached notices; no acceptance
 suite/tests-ready currently. AIN-251/257 remain downstream. AIN-273 PM11976 requires
@@ -34,9 +36,10 @@ merged-head required CI including AIN-490, not another sandbox-only journey.
 Shared/XDS releases, production registry audit and final aggregate delivery remain
 open. Do not mark parent delivered or promote incomplete sprint aggregates.
 
-Next: finish combined exact-head CI and feature-to-sprint integration for70,
-refresh combined verification, update ticket states with evidence and request the
-next independent test readiness. Preserve original all-child scope.
+Root PR127 now pins API7f20d797 for consumer verification; root CI/integration pending.
+Next: verify/integrate root pin, then independent Test readiness for250 and published
+compiler for267; preserve all13 unfinished child obligations. Default delivery,
+shared migrations, production audit, packages and deployment remain outstanding.
 
 
 ## AIN-234 all-subtask completion checkpoint (2026-12-02; incomplete)
