@@ -36,8 +36,13 @@ merged-head required CI including AIN-490, not another sandbox-only journey.
 Shared/XDS releases, production registry audit and final aggregate delivery remain
 open. Do not mark parent delivered or promote incomplete sprint aggregates.
 
-Root consumer pin: PR127 uses API7f20d797; its exact-head CI and merge receipts
-are linked on the PR and in Jira. Next: independent Test readiness for250 and published
+Root consumer pin PR127 -> API7f20d797 is BLOCKED and draft. Exact-head root
+CI46944462395 verified32 installed packages against27 registry archives, then failed
+component-policy:check: API sprint includes AIN-489 metadata sync9492d36, while locked
+published XDS lacks formAllowed/summary/placement metadata. Preserve the sync and
+strict parity check. AIN-489 coordinated publication plus consumer lock updates
+and fresh root CI are required before this pin can merge. No root merge claimed.
+Next: resolve that publication gate, independent Test readiness for250 and published
 compiler for267; preserve all13 unfinished child obligations. Default delivery,
 shared migrations, production audit, packages and deployment remain outstanding.
 

@@ -81,3 +81,5 @@ PM11976 makes merged-head required CI authoritative; default delivery still sepa
 No required child or dependent acceptance was dropped from scope.
 
 Final API integration: PR69 merged7959efe (CI46941416616,215 tests); PR70 merged7f20d797 (combined CI46943172765,267 tests). Root127 pins7f20d797 for consumer verification. AIN-248 Done;15/28 parent children Done. No default delivery/deployment.
+
+Root consumer blocker: PR127 draft, CI46944462395 fails component-policy parity. Existing AIN-489 API sync9492d36 contains unpublished XDS metadata; locked published registry lacks it.32 packages/27 archives integrity verified first. Keep regenerated catalogs and parity check intact; coordinate authorized XDS/Constants publication and consumer locks, then rerun root CI. This is an existing required publication dependency, not a new scope exclusion.
