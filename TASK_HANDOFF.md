@@ -1,5 +1,101 @@
 # Task handoff
 
+## AIN-250 tests-ready implementation checkpoint (2026-12-02; incomplete)
+
+PM12098 resolved notice recipients and required POST/PUT parity. Test12107 marked
+AIN-250 tests-ready at55d8038 (41 independent tests), imported unchanged into API
+feature/AIN-250-tested-edits, /private/tmp/ain250-api-20261202. AIN-250 is now In
+Progress. This supersedes the earlier AC10 test gate; the owner Test-first policy
+was honored. AIN-251/257 still require250 integrated;267 still requires publication.
+
+Verified prerequisites implemented:
+- Feedback PR12 head d959e8afe9e7dce7f3e14d2544e178990cea9b05, merged into canonical
+  sprint/37-s02 at5bd36646b4d0901aa0cc95cb50f6e3131049dc80. CI46991755626 verify and
+  merge-gate PASS. New authenticated tenant-scoped POST versions/read returns exact
+  confirmed immutable snapshots; pending/abandoned/other-tenant reads404. Local
+  check/build and36 tests pass,0skips. Initial fresh DB run hit the existing concurrent
+  schema-creation race; initialized DB rerun passed. No migration or deployment.
+  Worktree /private/tmp/ain250-feedback-20261202. JS has syntax/build+ESLint; noTScheck.
+- API draft PR72 at8274a3a: specific lob/subType DB template resolution,422 for no
+  configured shape; defaultFormStructure imports isolated to seed; authenticated
+  pipeline baseline readsDB. Historical GET values reconstructs version0 from saved
+  manual input and later mono snapshots through Feedback's confirmed read, using
+  historical line pins and attachments; cross-tenant reads404. No current-data fallback.
+  CI pins Feedback d959e8a; complete250 acceptance is mandatory and regression cache
+  now includes the imported acceptance fixture. All independent tests unchanged.
+- API npm format/check/build PASS. Real PostgreSQL+real Feedback selected77 tests:
+  44pass/33fail =36passing form/route/history regressions plus8/41 acceptance passes.
+  All33 failing acceptance cases remain unfinished; no merge readiness claimed.
+  Logs /private/tmp/ain250-{check,build,verification,history-tests}.log and
+  /private/tmp/ain250-feedback-{check,tests}.log. DisposablePG ain250-test-postgres
+  port15439; no shared database touched.
+
+New concrete protocol conflict, Jira12110: P1 requires first edit expected0→1,
+while current Feedback saves baseline1+edit2; existing twoPhase.test.js and
+valuesSnapshot.test.js explicitly require2 and both pending rows. Do not lie about
+returned version, introduce a second counter, or edit/skip either independent
+contract. Test/PM must reconcile initial-baseline allocation, including legacyPUT,
+replay and abandon, before changing that protocol.
+
+Remaining250: shared POST/PUT editSubmission orchestration, shapeOps and risk-class
+re-pins, additive pin/audit migration, changed-path audit, detached/restored values,
+transactional notices, retry/failure acceptance and final integrated regressions.
+Historical reads for future derived/risk-class changes also need that integration.
+AIN-259 COVERAGE_FIELDS seed mapping remains open. No parent child closed here.
+All13 unfinished AIN-234 children remain in scope; overall objective incomplete.
+Root127 still draft with known AIN-489 publication/catalog blocker. No default
+merge, shared migration, package publication or deployment. Next: independent
+allocation decision/tests, complete250, then251/257 in dependency order.
+
+
+## AIN-250 tests-ready implementation checkpoint (2026-12-02; incomplete)
+
+PM12098 resolved notice recipients and required POST/PUT parity. Test12107 marked
+AIN-250 tests-ready at55d8038 (41 independent tests), imported unchanged into API
+feature/AIN-250-tested-edits, /private/tmp/ain250-api-20261202. AIN-250 is now In
+Progress. This supersedes the earlier AC10 test gate; the owner Test-first policy
+was honored. AIN-251/257 still require250 integrated;267 still requires publication.
+
+Verified prerequisites implemented:
+- Feedback PR12 head d959e8afe9e7dce7f3e14d2544e178990cea9b05, merged into canonical
+  sprint/37-s02 at5bd36646b4d0901aa0cc95cb50f6e3131049dc80. CI46991755626 verify and
+  merge-gate PASS. New authenticated tenant-scoped POST versions/read returns exact
+  confirmed immutable snapshots; pending/abandoned/other-tenant reads404. Local
+  check/build and36 tests pass,0skips. Initial fresh DB run hit the existing concurrent
+  schema-creation race; initialized DB rerun passed. No migration or deployment.
+  Worktree /private/tmp/ain250-feedback-20261202. JS has syntax/build+ESLint; noTScheck.
+- API draft PR72 at8274a3a: specific lob/subType DB template resolution,422 for no
+  configured shape; defaultFormStructure imports isolated to seed; authenticated
+  pipeline baseline readsDB. Historical GET values reconstructs version0 from saved
+  manual input and later mono snapshots through Feedback's confirmed read, using
+  historical line pins and attachments; cross-tenant reads404. No current-data fallback.
+  CI pins Feedback d959e8a; complete250 acceptance is mandatory and regression cache
+  now includes the imported acceptance fixture. All independent tests unchanged.
+- API npm format/check/build PASS. Real PostgreSQL+real Feedback selected77 tests:
+  44pass/33fail =36passing form/route/history regressions plus8/41 acceptance passes.
+  All33 failing acceptance cases remain unfinished; no merge readiness claimed.
+  Logs /private/tmp/ain250-{check,build,verification,history-tests}.log and
+  /private/tmp/ain250-feedback-{check,tests}.log. DisposablePG ain250-test-postgres
+  port15439; no shared database touched.
+
+New concrete protocol conflict, Jira12110: P1 requires first edit expected0→1,
+while current Feedback saves baseline1+edit2; existing twoPhase.test.js and
+valuesSnapshot.test.js explicitly require2 and both pending rows. Do not lie about
+returned version, introduce a second counter, or edit/skip either independent
+contract. Test/PM must reconcile initial-baseline allocation, including legacyPUT,
+replay and abandon, before changing that protocol.
+
+Remaining250: shared POST/PUT editSubmission orchestration, shapeOps and risk-class
+re-pins, additive pin/audit migration, changed-path audit, detached/restored values,
+transactional notices, retry/failure acceptance and final integrated regressions.
+Historical reads for future derived/risk-class changes also need that integration.
+AIN-259 COVERAGE_FIELDS seed mapping remains open. No parent child closed here.
+All13 unfinished AIN-234 children remain in scope; overall objective incomplete.
+Root127 still draft with known AIN-489 publication/catalog blocker. No default
+merge, shared migration, package publication or deployment. Next: independent
+allocation decision/tests, complete250, then251/257 in dependency order.
+
+
 ## Independent test handoffs refreshed (2026-12-02; gates retained)
 
 Owner identified the new AIN-250 tranche 2, AIN-251 history and AIN-257 proposal
