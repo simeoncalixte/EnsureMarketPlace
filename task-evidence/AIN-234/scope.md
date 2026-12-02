@@ -66,3 +66,16 @@ AIN-494 Done after independent Review11960/12027, merged PR9 CI46922305609 and f
 API PR68 at23add77 implements495 consumer compatibility. Static check/build pass; unchanged route20 + new unit5 =25 pass against both released0.3.0 and local shared47d3316. CI46932578167 running. Logs saved here. CI now requires registry regression suite; package version unchanged. No deployment or production audit.
 
 Final API integration: PR68 merged into sprint atcfc0a1206b5ee82046598121a12aeaaf35a81e29 after exact-head CI46932578167 PASS (147 submissions +6 CRUD +25 registry tests; static/build/migrations/merge-gate PASS). No default merge, package publication, production audit or deployment. AIN-495 remains open.
+
+### Test-ready continuation
+
+Owner confirmed AIN-248 and AIN-306 tests-ready. AIN-306 is additional authorized
+scope (parent AIN-296), not a replacement for the AIN-234 children. Test branches
+6220d04/cab6ee8 were imported unchanged. API PR69 implements248, API PR70 implements306;
+see TASK_HANDOFF.md for current verification and integration status.
+
+Fresh remaining gates:267 needs published266 compiler plus independent Test gate
+(PM10948);250 needs248/273 integration and independent Test gate (PM10949), including
+11783 revalidation/restore and11357 detached notices.251/257 downstream.273 latest
+PM11976 makes merged-head required CI authoritative; default delivery still separate.
+No required child or dependent acceptance was dropped from scope.

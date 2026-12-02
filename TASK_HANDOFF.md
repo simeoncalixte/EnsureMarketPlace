@@ -1,5 +1,39 @@
 # Task handoff
 
+## AIN-248 / AIN-306 test-ready continuation (2026-12-02; integration pending)
+
+Owner confirmed both tickets tests-ready; AIN-306 supplements the original ALL
+AIN-234 objective. Independent Test branches merged unchanged into isolated
+sprint-based features. Existing workspace changes preserved.
+
+- AIN-248: API PR69, feature/AIN-248-submission-shapes,
+  /private/tmp/ain248-api-20261202. Implements private shape derive/promote,
+  historical pins, detached line data, immutable audit, and two-phase retry recovery.
+  All36 acceptance plus related regressions passed (85 tests). CI exposed an older
+  pin-migration rollback conflict; fixed the new trigger (no old migration/test edits).
+  Final static/build plus41 migration/acceptance/recovery tests pass; CI rerunning.
+  Migration20261202010000 only applied to disposable PostgreSQL. Rollback before use;
+  after use preserve history. No shared migration/deployment/default delivery.
+- AIN-306: API PR70 atbda327b, feature/AIN-306-bound-contracts,
+  /private/tmp/ain306-api-20261202. GET /api/underwriting/bound-contracts and /counts,
+  tenant-scoped, PM11556 inclusive expiration dates, recorded exact monetary strings,
+  undated counts, stable keyset pagination.49 unchanged acceptance+3HTTP tests pass;
+  npm check/build pass. CI running. No migration; AIN-296 UI remains separate.
+
+Jira progress comments12055/12056. Full remaining AIN-234 map is unchanged until
+integration evidence is reconciled. AIN-267 explicitly awaits AIN-266 published
+compiler and independent Test gate (PM10948). AIN-250 awaits248/273 and Test gate,
+including PM11783 restore/revalidation and11357 detached notices; no acceptance
+suite/tests-ready currently. AIN-251/257 remain downstream. AIN-273 PM11976 requires
+merged-head required CI including AIN-490, not another sandbox-only journey.
+Shared/XDS releases, production registry audit and final aggregate delivery remain
+open. Do not mark parent delivered or promote incomplete sprint aggregates.
+
+Next: finish exact-head CI and serial feature-to-sprint integration for69 then70,
+refresh combined verification, update ticket states with evidence and request the
+next independent test readiness. Preserve original all-child scope.
+
+
 ## AIN-234 all-subtask completion checkpoint (2026-12-02; incomplete)
 
 Owner objective: complete ALL AIN-234 subtasks. Fresh Jira audit found28 children;
