@@ -1,5 +1,22 @@
 # Task handoff
 
+## Open PR reconciliation (2026-12-02; in progress)
+
+Owner requested completion of all open PRs, conflicts first. Fresh root inventory
+contained 17 PRs, not 18. Thirteen pointer PRs (93,96,99,102,103,104,106,107,108,
+110,112,113,114) reference submodule commits already ancestral to current main
+pins. Isolated conflict resolutions produced trees identical to main; those PRs
+are superseded, with ancestry evidence on each PR and branches preserved.
+
+Historical documentation PRs 92,94,95 are consolidated into 98 without deleting
+logs or review history. Historical statuses below are dated evidence, not current
+requirements. Current release-parity and explicit merge-gate must pass before
+integration. No application source, migrations or deployments changed.
+
+Original AIN-486, AIN-263 and xds/design-ready scope remains incomplete: fresh
+Jira shows 486 To Do; 263 AI Review with open child397 and downstream253.
+Continue current acceptance/evidence reconciliation after the PR queue.
+
 ## AIN-379 root CI dependency installation (2026-11-29)
 
 Owner confirmed checkout token repaired; main run46269637774 now fails TS2307 in
