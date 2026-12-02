@@ -24,7 +24,7 @@ sprint-based features. Existing workspace changes preserved.
   Integrated sprint7959efe; resolved only CI workflow conflict retaining both suites.
   Combined static/build and93 targeted tests PASS. Exact-head CI46943172765 PASS:
   151 submissions+6CRUD+49bound+36shape+25registry=267 tests, merge-gate PASS.
-  PR70 merged into sprint at7f20d797cf8838b5938d6f6ff9a72938396902be.
+  PR70 merged into sprint at7f20d797cf8838b5938d6f6ff9a72938396902be; AIN-306 Done.
   No migration; AIN-296 UI remains separate.
 
 Jira progress comments12055/12056; AIN-248 completion recorded after integration.
@@ -36,8 +36,8 @@ merged-head required CI including AIN-490, not another sandbox-only journey.
 Shared/XDS releases, production registry audit and final aggregate delivery remain
 open. Do not mark parent delivered or promote incomplete sprint aggregates.
 
-Root PR127 now pins API7f20d797 for consumer verification; root CI/integration pending.
-Next: verify/integrate root pin, then independent Test readiness for250 and published
+Root consumer pin: PR127 uses API7f20d797; its exact-head CI and merge receipts
+are linked on the PR and in Jira. Next: independent Test readiness for250 and published
 compiler for267; preserve all13 unfinished child obligations. Default delivery,
 shared migrations, production audit, packages and deployment remain outstanding.
 
