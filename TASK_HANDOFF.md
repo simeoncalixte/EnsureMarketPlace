@@ -1,5 +1,21 @@
 # Task handoff
 
+## Owner confirmation: keep Test-first gate (2026-12-02)
+
+Owner explicitly chose "Keep the Test-first implementation gate" when asked about
+starting draft250/267 code. Do not interpret later generic continuation as a waiver.
+No backend implementation changed in this continuation. Refreshed Jira250/251/257/267
+remain To Do without tests-ready; compiler publication remains outstanding.
+
+Prepared [backend Test handoff](task-evidence/AIN-234/backend-test-handoff.md): full
+250 AC-to-source coverage map, real-feedback test requirement, atomic retry/failure
+cases and remaining267/251/257 dependencies. Identified a recipient-contract gap:
+PM11357 says underwriter(s), but audited code exposes workflowState.assignedToUser;
+submitter display fallback must not silently become notification recipients.
+PM/Test needs to pin recipient semantics. Existing implementation and CI receipts
+remain unchanged. All13 unfinished parent children retained; overall incomplete.
+
+
 ## Backend continuation (2026-12-02; verified progress, overall incomplete)
 
 Owner requested continuation of AIN-234 backend tickets. Full13-child remaining
