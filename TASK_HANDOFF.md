@@ -15,7 +15,8 @@ AIN-495 consumer compatibility: API PR68,23add77, based on sprint29acdd1 contain
 fetched main. Expands legacy registry keys before full-path guards, retains keys,
 logs unmatched declarations; no stored configuration rewrite. npm format/check/build
 pass; unchanged route20 + unit5 pass on both released Shared0.3.0 and pending local
-Shared47d3316. Required CI46932578167 running. No shared dependency version bump.
+Shared47d3316. Required CI46932578167 PASS:147 submissions+6CRUD+25registry=178tests,0failures;
+merge-gate PASS. PR68 merged into sprint atcfc0a12. No shared dependency version bump.
 Worktree:/private/tmp/ain234-api-20261202. Evidence logs and live snapshots remain
 in workspace output/ain-234-completion. Existing workspace changes preserved.
 
@@ -24,8 +25,8 @@ Backend chain248/273/267→250→251/257; components/release feed252/253/254;255
 Required dependencies and PM comment amendments stay in scope. Shared/XDS/Constants
 publication, production registry audit, shared migrations and deployment retain
 existing authority. Aggregates stay draft until full committed acceptance passes.
-Next:finish PR68 CI/integration, then continue backend chain and required independent
-Test/Design gates. No package release, default delivery or deployment claimed.
+Next:continue backend chain and required independent Test/Design gates; API68
+is sprint-integrated, not main-delivered. Production registry audit remains outstanding. No package release, default delivery or deployment claimed.
 
 
 ## Open PR reconciliation (2026-12-02; in progress)

@@ -64,3 +64,5 @@ Shared release remains owner-controlled. Production registry audit remains owner
 AIN-494 Done after independent Review11960/12027, merged PR9 CI46922305609 and fresh18/18 condition tests. AIN-423 Done after independent Review12034, Design12023/12021, merged XDS54 at91f6479 and six downloadable PNGs verified (423-attachment-receipts.json). AIN-256 still requires release/consumer adoption and StructureTree dependency. Current child count14 Done/14 open.
 
 API PR68 at23add77 implements495 consumer compatibility. Static check/build pass; unchanged route20 + new unit5 =25 pass against both released0.3.0 and local shared47d3316. CI46932578167 running. Logs saved here. CI now requires registry regression suite; package version unchanged. No deployment or production audit.
+
+Final API integration: PR68 merged into sprint atcfc0a1206b5ee82046598121a12aeaaf35a81e29 after exact-head CI46932578167 PASS (147 submissions +6 CRUD +25 registry tests; static/build/migrations/merge-gate PASS). No default merge, package publication, production audit or deployment. AIN-495 remains open.
