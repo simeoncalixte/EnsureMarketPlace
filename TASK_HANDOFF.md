@@ -1,5 +1,33 @@
 # Task handoff
 
+## Independent test handoffs refreshed (2026-12-02; gates retained)
+
+Owner identified the new AIN-250 tranche 2, AIN-251 history and AIN-257 proposal
+suites as potential unblockers. Fresh Jira confirms the tests exist, but not all
+implementation prerequisites are satisfied. The explicit owner instruction to
+keep the Test-first implementation gate remains in force.
+
+- AIN-250 tests/AIN-250 at da0e6f1: 32 independent tests; Test reports 28 failures
+  and 4 passes on main. Comment12090 explicitly says not tests-ready: AC10 notices
+  still needs PM recipient semantics and independent tests. Do not begin partial
+  implementation as a workaround for the ticket-level gate.
+- AIN-251 tests/AIN-251 at4974c79: tests-ready; Test reports12 failures/1 pass.
+  PM10950 still requires AIN-250 merged first. Compare uses ?from=&to= (12092).
+- AIN-257 tests/AIN-257 ate7d6d46: tests-ready; Test reports19 failures.
+  PM10951 still requires AIN-248 and AIN-250 merged first.
+- AIN-267 tests/AIN-267 atbdf4cac: now tests-ready; Test reports4 failures/12 passes.
+  PM10948 still requires AIN-266 published and the API dependency updated.
+
+These are independent Test receipts, not new passing implementation verification.
+Prepared isolated API feature/AIN-250-tested-edits in
+/private/tmp/ain250-api-20261202 with unchanged Test branch merged onto sprint
+0ddf513; no application edits. It is preparation only, not implementation readiness.
+No ticket closed, package published, shared migration applied or deployment made.
+Full AIN-234 outcome remains incomplete with all13 unfinished children retained.
+Next: PM pins notice recipients and Test completes AC10, allowing250 first, then
+251/257; owner-controlled compiler publication separately unlocks267.
+
+
 ## Owner confirmation: keep Test-first gate (2026-12-02)
 
 Owner explicitly chose "Keep the Test-first implementation gate" when asked about
