@@ -12,7 +12,7 @@ Original objective: complete every AIN-234 subtask, including required dependenc
 | AIN-246 | Done | [Shape 3] Unified shape contract: section tree with sub-sections and simple/complex components (shared package) |
 | AIN-245 | Done | [Shape 2] Lock down risk-class schema authoring routes (org, role and publisher taken from the request body) |
 | AIN-244 | Done | [Shape 1] Design record: user-editable submission shape model |
-| AIN-248 | To Do | [Shape 5] Per-submission shape: derive a submission-scoped schema version from the pin, and promote it to the org template |
+| AIN-248 | Done (sprint-integrated PR69; CI215 tests) | [Shape 5] Per-submission shape: derive a submission-scoped schema version from the pin, and promote it to the org template |
 | AIN-249 | Done | [Shape 6] Rebase submission data onto a new shape version without losing values |
 | AIN-250 | To Do | [Shape 7] Create/edit-submission API: serve and validate the DB-configured shape, save a new version |
 | AIN-251 | To Do | [Shape 8] Version history API: list versions, view any version in its own shape, diff two versions |
