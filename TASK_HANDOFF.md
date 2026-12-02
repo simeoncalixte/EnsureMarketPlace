@@ -1,5 +1,43 @@
 # Task handoff
 
+## AIN-250 conflict resolved; final verification (2026-12-02)
+
+Owner explicitly instructed Backend to resolve the test conflict and continue.
+Resolution: API manual-input is the durable version-zero parent. API form edits opt
+into manualBaselineVersion:0, so Feedback writes exactly one pending edit at1.
+Legacy Feedback callers retain baseline1/edit2; no renumbering, second counter or
+reuse of abandoned numbers. Independent41 AIN-250 tests and legacy Feedback tests
+remain unchanged. Earlier Test/PM-allocation blocker is superseded/resolved.
+
+Feedback PR13 head de51be45f113ec0315e70172c9d625d53b1971ae merged into sprint at
+eaa23f3bad770e8312bcb4235ee883857f1584db. CI46998340496 verify/merge-gate PASS;
+37 real-PG tests pass,0skips. No Feedback migration. API72 head a813c78 implements
+shared POST/PUT mono-form editSubmission, private shape/value saves, version-backed
+re-pins, immutable lifecycle audit, detached values/restoration, atomic notices,
+operation retries, explicit integer validation and final locked-status revalidation.
+New API migration20261202020000 is additive; rollback tested before use, refuses
+after immutable edit history exists. Disposable PostgreSQL only, no shared migration.
+
+Verification: API format/check/build pass; final focused46 tests pass (41 unchanged
+acceptance plus history, replay, rollback, lifecycle-race and real API journey).
+Earlier combined80 and full submissions160 passed; final stable full suite and CI
+46999136356 are in progress. An intermediate full run overlapped a callback-signature
+edit and is invalid evidence; frozen-head rerun is required, not waived. Complete
+real-service version journey passes with37 Feedback tests. Backend-owned journey
+assertions now reflect version1 and the root runner uses the full migration chain;
+independent acceptance assertions were not modified. Root runner validated from an
+isolated workspace pointing at the exact feature sources.
+
+API worktree /private/tmp/ain250-api-20261202; Feedback worktree
+/private/tmp/ain250-feedback-20261202 on feature/AIN-250-zero-baseline. Full logs in
+/private/tmp/ain250-final-*.log, /private/tmp/ain250-journey.log and zero-*.log.
+Next: confirm frozen-head full CI, ready/integrate API72, record250 acceptance;
+then251 history and257 proposals sequentially. Their unchanged independent suites
+are available.267 still awaits owner compiler publication. All13 unfinished parent
+children retained until verified closure. Root127 stays draft with489 catalog gate.
+No default merge, release, package publication or deployment performed.
+
+
 ## AIN-250 tests-ready implementation checkpoint (2026-12-02; incomplete)
 
 PM12098 resolved notice recipients and required POST/PUT parity. Test12107 marked

@@ -39,7 +39,12 @@ async function run() {
       '@simeoncalixte/ensured-pipeline-shared/db/models',
     );
     db = getSequelize();
-    await db.sync({ force: true });
+    apiRequire('ts-node').register({
+      transpileOnly: true,
+      project: path.join(root, 'EnsuredAPI/tsconfig.json'),
+    });
+    const { createMigrator } = apiRequire('./src/db/migrator');
+    await createMigrator(db).up();
     assert.equal(db.models.CanonicalSubmission, undefined);
     await db.query('CREATE DATABASE feedback_revision_test');
     const { Pool } = feedbackRequire('pg');
