@@ -1,5 +1,44 @@
 # Task handoff
 
+## Backend continuation (2026-12-02; verified progress, overall incomplete)
+
+Owner requested continuation of AIN-234 backend tickets. Full13-child remaining
+scope retained; backend focus259/266/267/250/251/257/273/495 plus required490.
+Fresh Jira:250/251/257/267 still not tests-ready.267 explicitly awaits published
+266 compiler.273/490 await main delivery.495 production audit remains owner-only.
+
+New prerequisite integrated: Shared PR14 (AIN-266 blank select/radio/date parity),
+head5a5b18c, merged into sprint at5b4543f666a530cccb58f5a2d5caa09d1348b4e6.
+CI46971200757 PASS: static/build,507 tests,4 existing OCR skips,merge-gate.
+Jira266 comment12073. No publication/API package bump;266 remains open.
+
+AIN-259 consumer gap confirmed: marketplace loadShapeContext loads only the
+organization's schema versions, omitting platform published paths/types. Working
+on feature/AIN-259-platform-history from API sprint7f20d797 with main05f19ff,
+worktree/private/tmp/ain259-api-20261202. New real-migration PostgreSQL route
+regressions exercise type/data-key changes, preview/replacement, retirement,
+unpublished platform and other-tenant isolation. Baseline4fail/2pass; fix6/6pass.
+API PR71 at2658091: check/build PASS;67 targeted tests PASS. CI46972948903
+PASS:157 submissions+6CRUD+49bound+36shape+25registry=273 tests; merge-gate PASS.
+Merged into API sprint at0ddf513bf8bc1b0ac39ab90ff0b5d8cde73c938e.
+COVERAGE_FIELDS seed migration remains250 scope; no silent closure of259.
+
+Recovered Confluence13860937 v1 via authenticated REST. Exact PM source body
+preserved in docs PR27 / feature/AIN-234-spec-reference at5c6b2fb,
+features/editable-submission-shapes.md, with historical status/lifecycle warning
+and later Jira amendments. Source text equality and links verified. Git reference
+posted to250/251/257 (12075/12076/12077). Docs27 remains draft: repo has no
+CI/merge-gate; no automatic merge readiness claimed. The reference is readable
+from the immutable commit; independent Test/prerequisite gates remain.
+
+Root draft127 now carries API0ddf513; the known489 published-catalog blocker
+is unchanged (catalog and lock inputs identical to the failed consumer check).
+No root/default merge, shared-database migration, package publication or deployment.
+Next backend implementation:267 after owner compiler publication + Test gate;
+250 after its independent acceptance is ready, then251/257. No additional child
+closed this continuation; all13 remaining child obligations are retained.
+
+
 ## AIN-248 / AIN-306 test-ready continuation (2026-12-02; overall incomplete)
 
 Owner confirmed both tickets tests-ready; AIN-306 supplements the original ALL

@@ -83,3 +83,10 @@ No required child or dependent acceptance was dropped from scope.
 Final API integration: PR69 merged7959efe (CI46941416616,215 tests); PR70 merged7f20d797 (combined CI46943172765,267 tests). Root127 pins7f20d797 for consumer verification. AIN-248 Done;15/28 parent children Done. No default delivery/deployment.
 
 Root consumer blocker: PR127 draft, CI46944462395 fails component-policy parity. Existing AIN-489 API sync9492d36 contains unpublished XDS metadata; locked published registry lacks it.32 packages/27 archives integrity verified first. Keep regenerated catalogs and parity check intact; coordinate authorized XDS/Constants publication and consumer locks, then rerun root CI. This is an existing required publication dependency, not a new scope exclusion.
+
+### Backend continuation after owner request
+
+AIN-266 blank parity fix Shared14 integrated at5b4543f; CI46971200757 static/build and507 tests pass with4 pre-existing OCR skips. No package publication.
+AIN-259 platform-history consumer defect fixed in API71 at2658091, merged0ddf513. New6 real-migration route regressions (baseline4 failed/2 passed);67 targeted tests and final CI46972948903 (273 tests,merge-gate) pass. Existing Test acceptance unchanged.259 still has publication/default and250 seed obligations.
+Recovered original PM spec13860937 v1 in docs27 at5c6b2fb. features/editable-submission-shapes.md preserves source text, marks historic notes, links amendments. Posted immutable Git reference to250/251/257. Docs draft: no repoCI/merge-gate; no auto-merge readiness claim.
+Root draft127 advances API pin0ddf513. Existing489 catalog publication blocker unchanged. Next backend gates: published266 compiler/Test267 and independent Test250, followed by251/257. User backend focus does not remove any original parent child.
