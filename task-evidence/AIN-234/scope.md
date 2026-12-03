@@ -1,3 +1,10 @@
+## Owner-approved AIN-500 resolution (2026-12-02)
+
+AIN-500 Done after explicit owner approval “Keep the corrected copy”, recorded Jira12120.
+DocsPR27 still awaits repository review/integration. Parent17Done/12unfinished; remaining
+251,252,253,254,255,256,257,259,266,267,273,495. Earlier pending-retention notes below
+are superseded; no new wiki access or broader delivery claim.
+
 ## Scope refresh: AIN-500 added (2026-12-02)
 
 Fresh Jira parent contains29 children:16 Done and13 unfinished after AIN-250

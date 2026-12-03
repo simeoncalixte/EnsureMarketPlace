@@ -1,5 +1,23 @@
 # Task handoff
 
+## AIN-500 owner approval recorded (2026-12-02)
+
+Owner explicitly approved “Keep the corrected copy”. Jira12120 records approval and
+all correction evidence; AIN-500 is Done. DocsPR27 head7d4857d retains the corrected
+Git copy, plain-text provenance and disclosure of the original wiki-API retrieval.
+Only the live provenance hyperlink changed; source body byte-identical. Fresh main
+and sprint are contained, diff clean. PR27 remains draft for repository Review because
+no CI/merge-gate exists; documentation integration and AIN-234 delivery are not claimed.
+No new wiki access. Parent now17Done/12unfinished:251,252,253,254,255,256,257,259,266,
+267,273,495. Earlier500 owner-pending notes below are superseded.
+
+AIN-251 API PR73 at9b3e739 remains draft; CI47003923488 is running static/build checks.
+All13 AIN-251 tests pass; final affected history106pass/1pre-existing AIN-271 backfill
+harness failure is recorded in12118/12119. Next: finish CI and integration verification,
+then AIN-257 implementation from its unchanged test-first baseline.267 still requires
+owner compiler publication. No default merge, shared migration, release or deployment.
+
+
 ## AIN-251 approved test correction and history implementation (2026-12-02)
 
 AIN-250 is Done and sprint-integrated: API PR72 merge7650cbd47cd5bdaadd230f4607c4985380efd2ed;
