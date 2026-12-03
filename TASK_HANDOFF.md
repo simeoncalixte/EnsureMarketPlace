@@ -3,14 +3,14 @@
 ## Backend continuation after approved publication (2026-12-03)
 
 The approved Shared0.4.0-rc.0 publication is complete (Jira12161, exact artifact below).
-AIN-267 draft API PR78 now4a8e9aafa4aecc849654bb2af78de5701f7d3efa. This supersedes
+AIN-267 draft API PR78 nowa9840a67101a49bc523791c2ca6e70ea68cb98a2. This supersedes
 older notes saying the hand-written validator remains: it is replaced by stored-schema
 validation plus documented transport normalization. Fixed immutable pin preservation through
 values-only edits, nested/table row identity, draft projection and duplicate hidden-value audit.
 Backend-owned regressions include the unchanged versionHistory.journey.ts against real
-PostgreSQL/Feedback. Final format/check/build PASS; full DB-enabled run403 PASS/12 FAIL,
-zero skips,38 suites. Independent acceptance untouched. Jira12165 records final evidence.
-Logs /private/tmp/ain267-complete-{format,check,build,tests}.log; worktree unchanged path below.
+PostgreSQL/Feedback. Final format/check/build PASS; final combined DB-enabled run406 PASS/12 FAIL,
+zero skips,39 suites. Independent acceptance untouched. Jira12165 records final evidence.
+Logs /private/tmp/ain267-integrated-{format,check,build,tests}.log; worktree unchanged path below.
 
 PR78 remains draft: Test fixture reconciliation12163 remains necessary. Two267 failures:
 maxLength12 setup creates a13-character value; hidden fixture expects1 while submitting4
@@ -24,8 +24,9 @@ worktree /private/tmp/ain252-api-20261203. Additive full DB definition on templa
 submission shape responses, including each line; legacy sections preserved. Test-first3/3
 failed for missing definition; final252/252 PASS,29 suites,zero skips; format/check/build PASS.
 Tests verify exact per-org definition, tenant isolation, effective nested shape after edit.
-Independent acceptance unchanged. CI47043507870 pending; PR nondraft/no hold at last read.
-Jira12166. Base ec5bff1 contains main05f19ff. No UI implementation/completion claimed.
+Independent acceptance unchanged. CI47043507870 submissions + merge-gate PASS; PR79 merged serially as
+81c366064b9337af17529d864e5c8709d24a1b4d after fresh exact-head/labels/ancestry checks.
+Jira12166/12168. Base ec5bff1 contains main05f19ff. Root API pin advanced to81c3660. No UI implementation/completion claimed.
 
 Fresh parent reconciliation:17 Done,12 unfinished. Required scope remains251/257 sprint
 integrated awaiting final delivery;259/266 consumer/default delivery;267 acceptance and
@@ -35,9 +36,13 @@ XDS StructureTree49 is now merged fb3bea8 (older conflict notes superseded), but
 Packages still lists XDS0.8.0 and Constants0.1.2. UI252 Test fixture /api-path dispute remains.
 Unrelated linked issues remain excluded per the existing ticket map below; no scope removed.
 
-Next: integrate79 only after fresh exact-head required CI/merge-gate/label checks; rebase267
-by merging current sprint and reverify if integration changes it. Resolve independent fixture
-conflicts, finish267 acceptance, then remaining published component/consumer/UI/E2E gates.
+PR78 merged current sprint81c3660; overlapping definition additions resolved by retaining
+full definition plus compiledJsonSchema in the service and backend-owned mock. Final combined
+format/check/build pass and406/418 tests pass; the same12 fixture failures remain. Independent
+acceptance unchanged. Earlier head4a8e9aa CI47042991276 failed the expected9 AIN-250
+detachment cases and merge-gate. New draft head is pushed; no integration readiness claim.
+Next: resolve independent fixture conflicts, finish267 acceptance, then remaining published
+component/consumer/UI/E2E gates.
 Aggregates API67/Feedback11/Shared13 and root127 remain draft under the full sprint manifest.
 No default merge, production data rewrite, migration or deployment. AIN-234 is incomplete.
 
