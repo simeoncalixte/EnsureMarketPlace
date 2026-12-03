@@ -1,5 +1,39 @@
 # Task handoff
 
+## Approved prerelease published; AIN-267 draft (2026-12-03)
+
+Owner explicitly approved publication of exact archive b7e7ed78c48f5033420736802199f9f463812c8f.
+Published @simeoncalixte/ensured-pipeline-shared@0.4.0-rc.0 to GitHub Packages with next;
+verified remote SHA1 matches and latest remains0.3.0. Evidence /private/tmp/ain266-published-evidence.json.
+SharedPR15 metadata integrated after fresh passing gates as e37432298d120fc2630e8ab96007e7ab8057c102.
+Jira12161 records publication. Earlier owner-pending notes below are superseded. No production
+migration, data rewrite, default merge or deployment; owner production registry audit remains.
+
+AIN-267 now In Progress. Isolated /private/tmp/ain267-api-20261203,
+feature/AIN-267-compiled-validation, draft API PR78 atc7fe32ec02a1381b8316a883caca0d55ca3f9082,
+based sprint ec5bff1/main05f19ff with unchanged tests/AIN-267 bdf4cac imported first.
+Actual registry dependency installed/pinned0.4.0-rc.0. Baseline4fail/40pass before code changes.
+Draft implements stored schema lookup, canonical coordinate mapping, readable errors, draft
+required-check projection and durable hidden-value detachment; mandatory267 CI added.
+Generated shared contract updates now emit deterministic Prettier output (staged hook passed).
+Final format/check/build PASS. Independent tests unchanged. Combined129tests:118pass/11fail;
+AIN-26714/16, forms28, registry25 and AI19 pass. The final generator change is formatting only.
+
+Concrete Test disputes in Jira12163: tightened edit setup creates13-char "Test dealName" with
+maxLength12; hidden fixture sends4 populated hidden fields but expects1. The latter also
+conflicts with old250 detachment/restore/notice fixture counts (9 further failures). No values
+discarded to satisfy counts; no Test-owned assertions changed. Test branch stillbdf4cac on lastfetch.
+Remaining implementation is explicit: replace legacy hand-written validator (still called by
+draft), complete stored-schema/draft/nested/cache/error-path coverage and full submissions journey.
+DO NOT promote/merge78 or claim267 complete. Test correction/confirmation is needed before
+acceptance can finish. Logs /private/tmp/ain267-{baseline,regressions,check3,build3}.log.
+
+Next: obtain Test fixture reconciliation (and PM if hidden-value semantics are disputed),
+finish the validator replacement, run all unchanged parity/acceptance and consumer suites,
+then independent Review and serial sprint integration. Full AIN-234 scope remains open:
+251/257 integrated awaiting delivery;259/266 release-consumer/default delivery;273 delivery/CI
+reconciliation;495 owner audit;252/253/254/255/256 UI/components/end-to-end obligations.
+
 ## Owner completion continuation (2026-12-03)
 
 Fresh Jira confirms AIN-251 and AIN-257 remain In Progress solely for delivery after
