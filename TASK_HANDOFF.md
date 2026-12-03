@@ -1,5 +1,46 @@
 # Task handoff
 
+## Backend continuation after approved publication (2026-12-03)
+
+The approved Shared0.4.0-rc.0 publication is complete (Jira12161, exact artifact below).
+AIN-267 draft API PR78 now4a8e9aafa4aecc849654bb2af78de5701f7d3efa. This supersedes
+older notes saying the hand-written validator remains: it is replaced by stored-schema
+validation plus documented transport normalization. Fixed immutable pin preservation through
+values-only edits, nested/table row identity, draft projection and duplicate hidden-value audit.
+Backend-owned regressions include the unchanged versionHistory.journey.ts against real
+PostgreSQL/Feedback. Final format/check/build PASS; full DB-enabled run403 PASS/12 FAIL,
+zero skips,38 suites. Independent acceptance untouched. Jira12165 records final evidence.
+Logs /private/tmp/ain267-complete-{format,check,build,tests}.log; worktree unchanged path below.
+
+PR78 remains draft: Test fixture reconciliation12163 remains necessary. Two267 failures:
+maxLength12 setup creates a13-character value; hidden fixture expects1 while submitting4
+populated hidden values. Same generic hidden inputs affect9 AIN-250 detached/restore/notice
+counts and1 AIN-251 count. No values discarded, assertions weakened or historical schema
+rewritten. CI retains mandatory acceptance. Latest Test head stillbdf4cac.
+
+AIN-252 backend dependency12133 addressed by API PR79, head
+abaf96f073cc4582c2096ddd91bf0c78f87514bc, feature/AIN-252-full-shape-response,
+worktree /private/tmp/ain252-api-20261203. Additive full DB definition on template and
+submission shape responses, including each line; legacy sections preserved. Test-first3/3
+failed for missing definition; final252/252 PASS,29 suites,zero skips; format/check/build PASS.
+Tests verify exact per-org definition, tenant isolation, effective nested shape after edit.
+Independent acceptance unchanged. CI47043507870 pending; PR nondraft/no hold at last read.
+Jira12166. Base ec5bff1 contains main05f19ff. No UI implementation/completion claimed.
+
+Fresh parent reconciliation:17 Done,12 unfinished. Required scope remains251/257 sprint
+integrated awaiting final delivery;259/266 consumer/default delivery;267 acceptance and
+integration;273 final delivery reconciliation;495 owner production registry audit and consumer
+release/default delivery;252/253/254 UI,255 end-to-end,256 component release/consumer work.
+XDS StructureTree49 is now merged fb3bea8 (older conflict notes superseded), but GitHub
+Packages still lists XDS0.8.0 and Constants0.1.2. UI252 Test fixture /api-path dispute remains.
+Unrelated linked issues remain excluded per the existing ticket map below; no scope removed.
+
+Next: integrate79 only after fresh exact-head required CI/merge-gate/label checks; rebase267
+by merging current sprint and reverify if integration changes it. Resolve independent fixture
+conflicts, finish267 acceptance, then remaining published component/consumer/UI/E2E gates.
+Aggregates API67/Feedback11/Shared13 and root127 remain draft under the full sprint manifest.
+No default merge, production data rewrite, migration or deployment. AIN-234 is incomplete.
+
 ## Approved prerelease published; AIN-267 draft (2026-12-03)
 
 Owner explicitly approved publication of exact archive b7e7ed78c48f5033420736802199f9f463812c8f.
