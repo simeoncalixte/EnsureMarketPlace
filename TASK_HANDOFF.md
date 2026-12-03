@@ -1,5 +1,25 @@
 # Task handoff
 
+## Backend run 65192e1a: root API pin moved to fead576 (2026-12-03)
+
+The backend role took this branch (feature/AIN-234-test-ready-delivery, root PR127) over from the idle agent continuation. Its last commit was 83c8914 at 05:48 UTC. This follows the run 7b1e5c2a precedent for API PR78.
+
+**What changed**
+- The root EnsuredAPI gitlink moved 81c3660 -> fead576cc4e048d604178a89be88e664e5693fd9, the current API sprint/37-s02 head.
+- fead576 is Review's merge of API PR78 (AIN-267, head 7edd8e5).
+- The owner waived AIN-503 (saved forms with a 0.3.0-shaped catalog snapshot) during development. Pre-0.4.0 saved forms that carry a catalog snapshot must be regenerated in dev data before a deal is created from them.
+
+**Evidence for AIN-267 at 7edd8e5 (Review, inbox 2555e770 / d7eca9c6)**
+- Static checks and build: PASS.
+- Acceptance: 276 PASS, plus the TZ case 49/49.
+- /test/submissions/: 182/182.
+- CI: green.
+
+**Root CI**
+- Root release-parity was already failing on "Application catalog differs from published XDS registry". That is the known AIN-489 blocker (unpublished XDS/Constants), not this pin.
+- This run did not verify root parity locally.
+- No deployment, release or default-branch delivery is claimed.
+
 ## Backend continuation after approved publication (2026-12-03)
 
 The approved Shared0.4.0-rc.0 publication is complete (Jira12161, exact artifact below).
