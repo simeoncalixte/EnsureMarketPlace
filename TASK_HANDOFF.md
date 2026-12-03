@@ -15,9 +15,10 @@ nested shape diff, plus successful edits through versions1/2/3 and exact earlier
 values/row identity. Historical getSubmissionValues line.values selection serves AIN-257
 AC1 and AIN-251 AC1 / parent AC2: legacy flat sections lose nested children. Both checks
 and the regression support retaining that change. Logs /private/tmp/ain257-review-*.log.
-PR body updated with this rationale. Current-head CI pending; keep draft until Review
-handoff, do not claim merge readiness based on old CI. No deployment or shared migration.
-Next: inspect current-head CI and re-request Review for12144; retain full AIN-234 scope.
+PR body updated with this rationale. Current-head CI47022800969 submissions+merge-gate
+PASS; GitHub MERGEABLE; fresh sprint69759a4 and main05f19ff unchanged. Review re-requested
+in PR75 comment7366020372; Jira12147 records resolution. Left draft for Review promotion
+and integration. No deployment or shared migration. Next: Review handoff; retain full AIN-234 scope.
 
 ## Backend continuation: AIN-257 implemented; AIN-259 seed isolation (2026-12-02)
 
