@@ -1,5 +1,24 @@
 # Task handoff
 
+## AIN-257 Review 12144 resolved (2026-12-02/03)
+
+API PR75 now at 524f1f23a46263670022e9492e093e4a3be9f72c, merging current sprint
+69759a428e238cb84c42d20efe9d471463eabb20 (PR73 history and PR74 snapshot readers) into
+remote feature head1ed5526. Main05f19ff is contained. Both conflicting files resolved by
+retaining history + proposal routes, mandatory AIN-251 + AIN-257 CI steps/artifacts, and
+Feedback f850181. Independent AIN-257 tests match their Test branch; AIN-251/250/467 tests
+match sprint unchanged. PR73 has landed; earlier hold notes below are superseded.
+
+Final local format/check/build PASS; 124/124 tests in AIN-257, AIN-251, AIN-250, AIN-467,
+proposal and history suites PASS. New combinedHistory.db.test.ts covers AI provenance and
+nested shape diff, plus successful edits through versions1/2/3 and exact earlier nested
+values/row identity. Historical getSubmissionValues line.values selection serves AIN-257
+AC1 and AIN-251 AC1 / parent AC2: legacy flat sections lose nested children. Both checks
+and the regression support retaining that change. Logs /private/tmp/ain257-review-*.log.
+PR body updated with this rationale. Current-head CI pending; keep draft until Review
+handoff, do not claim merge readiness based on old CI. No deployment or shared migration.
+Next: inspect current-head CI and re-request Review for12144; retain full AIN-234 scope.
+
 ## Backend continuation: AIN-257 implemented; AIN-259 seed isolation (2026-12-02)
 
 AIN-251 PR73 head9b3e739 CI47003923488 submissions+merge-gate PASS. Fresh Jira PM12124
