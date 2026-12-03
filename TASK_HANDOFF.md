@@ -1,5 +1,41 @@
 # Task handoff
 
+## AIN-251 approved test correction and history implementation (2026-12-02)
+
+AIN-250 is Done and sprint-integrated: API PR72 merge7650cbd47cd5bdaadd230f4607c4985380efd2ed;
+head a813c7825dcb28498b162e3b68bc232aebbdad85, CI46999136356 PASS including merge-gate.
+Final frozen-head regression323/323 passed. This supersedes the in-progress checks below.
+
+AIN-251 is In Progress in /private/tmp/ain251-api-20261202 (feature/AIN-251-version-history).
+Independent tests at4974c79 were imported first. Owner explicitly approved exactly two
+Test-owned assertion corrections: include saved initial version0 in effective history,
+retaining all pending/abandoned exclusion assertions. Those two changes passed13/13.
+The earlier automatic approval rejection was resolved by that explicit owner approval.
+No other independent assertions or README were changed.
+
+Feedback prerequisite PR14 head f8501815fcdcf235eb43cc99c7edbb208639d730 is sprint-integrated
+at821fa983017efde40a778c1d2621fe81c0a7fda2, CI47002293517 verify/merge-gate PASS.
+Authenticated tenant-scoped keyset history returns metadata only, excludes pending writes,
+and labels abandoned attempts. All39 real-PG tests pass,0skips; check/build pass.
+No migration. API history list/read/compare implementation and extra multi-line regression
+are in API draftPR73 at0b1bf5b6316cdf3d484372e6227f880c6e51c650. Final combined334/334
+across29suites passed at that head, including13 acceptance and2 new multi-line/cursor tests.
+A further historical multi-line guard now requires Feedback to confirm a requested positive
+version before serving stored lines; this follow-up is uncommitted and final checks/reruns
+are in progress. PR73 is kept draft until verified. Logs /private/tmp/ain251-final-regressions2.log
+and /private/tmp/ain251-multiline-regressions.log are pending, not yet passing evidence.
+
+Remaining parent scope:251,252,253,254,255,256,257,259,266,267,273,495,500.
+AIN-234 has29children,16Done/13unfinished. AIN-500 docs link fix7d4857d retains source body
+and retrieval disclosure; PM permission to keep the copy in Git remains pending.
+AIN-257 is next after251; unchanged independent tests e7d6d46 imported into
+/private/tmp/ain257-api-20261202, feature/AIN-257-shape-proposals, based current sprint7650cbd.
+Baseline19/19 fail on missing implementation as expected (/private/tmp/ain257-baseline.log).
+No257 implementation yet. Required scope includes nested acceptance, chat/ingestion triggers,
+atomic proposal acceptance/audit, rate limits and provenance beyond fixture-only behavior.267 still requires owner-published266 compiler.
+No default merge, shared migration, package release or deployment. Overall objective incomplete.
+
+
 ## AIN-250 conflict resolved; final verification (2026-12-02)
 
 Owner explicitly instructed Backend to resolve the test conflict and continue.

@@ -1,3 +1,18 @@
+## Scope refresh: AIN-500 added (2026-12-02)
+
+Fresh Jira parent contains29 children:16 Done and13 unfinished after AIN-250
+integration. AIN-500 is newly required backend documentation review work, not an
+unrelated link. Live legacy wiki reference removed in docs PR27 at7d4857d;
+source body byte-identical and diff clean. The original wiki-API retrieval remains
+disclosed. PM confirmation that the Git copy may remain is explicitly required and
+pending;500 is In Progress, not Done. The pre-existing design/AIN-262 link is excluded
+by500's own scope. No new wiki calls were made.
+
+AIN-250 allocation conflict is resolved by owner direction. See TASK_HANDOFF and
+Jira12113 for the version-zero protocol, Feedback13 sprint integration and passing
+acceptance. Its earlier Test/PM-blocker entry is historical, not a current gate.
+AIN-251/257 remain sequenced after250 integration;267 retains compiler publication.
+
 # AIN-234 completion scope — 2026-12-02
 
 Original objective: complete every AIN-234 subtask, including required dependencies and integrated acceptance. Overall incomplete. Live issue descriptions and recent comments are in issues.json, comments.json, dependencies.json; comments supplement acceptance criteria.
