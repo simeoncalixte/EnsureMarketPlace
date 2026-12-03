@@ -1,5 +1,52 @@
 # Task handoff
 
+## Backend continuation: AIN-257 implemented; AIN-259 seed isolation (2026-12-02)
+
+AIN-251 PR73 head9b3e739 CI47003923488 submissions+merge-gate PASS. Fresh Jira PM12124
+and Review12128 explicitly hold it draft until Test confirms owner-approved correction9b9c479.
+Review independently verified20 history+41 edit tests. Do not merge or bypass this hold.
+
+AIN-257 is In Progress, API draftPR75, feature/AIN-257-shape-proposals at
+c8d1ade618ffbccd1c6e76959b9f2deee11a68f1, /private/tmp/ain257-api-20261202.
+All19 independent tests frome7d6d46 remain byte-identical. Adds shape/palette/preview tools,
+bounded schema validation, per-user proposal rate limits, immutable provenance, tenant-scoped
+list/read/accept/reject routes, atomic edit+audit+proposal decisions, partial acceptance,
+replay, stale preview and evidence enforcement. Chat first reads the authorized shape;
+ingestion reads a tenant-scoped output artifact and maps ops to stored document evidence.
+Neither auto-applies. Nested answers keep their tree and validate recursively; legacy strict
+converter remains unchanged. New migration20261202030000 adds proposal storage and chat receipt;
+rollback passes before use and refuses after immutable provenance exists. No shared migration.
+
+Verification: full affected backend351/351 (31suites) passed; final focused29/29 after adding
+rollback coverage; format/check/build PASS. Existing chat9/9 and Storybook interaction
+ai-application-chat-live--authenticated-whole-app PASS in isolated verification workspace.
+Backend-owned chat harness clones synthetic Response bodies and accepts workspace override;
+assertions unchanged. Four recorded evaluations PASS; opt-in live runner exists but not run.
+CI47011367667 pending; complete257 acceptance mandatory. Logs /private/tmp/ain257-*.log.
+
+AIN-257 + heldAIN-251 local integration verified in /private/tmp/ain257-combined-20261202,
+local-only verify/AIN-257-history merge5584b78. Route and workflow insertion conflicts resolved
+by retaining both features and both mandatory suites. check/build PASS;50/50 tests including
+new nested AI history comparison pass. This proves compatibility, NOT sprint integration or
+permission to bypass Test. Combined regression file test/submissions/proposals/combinedHistory.db.test.ts
+is on the local verification branch for carrying into257 after251 integrates. PR75 stays draft.
+
+AIN-259 item6 now in /private/tmp/ain259-seed-20261202, feature/AIN-259-seed-component-defaults,
+based sprint7650cbd + main05f19ff. Baseline new unit1fail/1pass reproduces field-id inference.
+COVERAGE_FIELDS mapping moved into submissionShapeSeed; converter becomes field-id agnostic.
+Original seed hash b911786d7fff0dec7260a929969946a5eef0abe196c1529cac58489f62134231 is a
+regression invariant; old coverage assertion retained against the seed, plus converter isolation
+and seed hash checks. No applied migration or stored row changed. Final checks/tests running;
+uncommitted, no PR yet. Remaining259 shared publication/default delivery and495 audit retained.
+
+Parent scope unchanged:17Done/12unfinished (251,252,253,254,255,256,257,259,266,267,273,495).
+267 awaits published266 compiler;273 requires Review/PM merged-head delivery reconciliation.
+Next: finish259 verification/publish feature; inspect75CI; obtain existing independent Test
+confirmation through the established Jira handoff, then serial sprint integration and final
+combined verification. Docs500 approval remains resolved. No default merge, package release,
+shared migration or deployment. Overall AIN-234 objective is incomplete.
+
+
 ## AIN-500 owner approval recorded (2026-12-02)
 
 Owner explicitly approved “Keep the corrected copy”. Jira12120 records approval and
