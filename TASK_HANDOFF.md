@@ -37,16 +37,18 @@ COVERAGE_FIELDS mapping moved into submissionShapeSeed; converter becomes field-
 Original seed hash b911786d7fff0dec7260a929969946a5eef0abe196c1529cac58489f62134231 is a
 regression invariant; old coverage assertion retained against the seed, plus converter isolation
 and seed hash checks. No applied migration or stored row changed. Final format/check/build PASS;
-118/118 affected tests PASS. API PR76 head42fb2fa is published, CI pending. Jira12136 records
-evidence. Remaining259 shared publication/default delivery and495 audit retained.
+118/118 affected tests PASS. API PR76 head42fb2fa CI47012717533 submissions+merge-gate PASS;
+merged serially into sprint at0ebf88e2cb4549b068d044f3b7e6bd8e439c5a19 after fresh
+labels, draft, exact head/base, main ancestry and CI checks. Jira12136 records local evidence. Remaining259 shared publication/default delivery and495 audit retained.
 
 Parent scope unchanged:17Done/12unfinished (251,252,253,254,255,256,257,259,266,267,273,495).
 267 awaits published266 compiler;273 requires Review/PM merged-head delivery reconciliation.
 Test branch tests/AIN-251 at6db25fb now records independent confirmation of9b9c479,
 13/13 tests and unchanged exclusions. Jira12138 links this evidence; Review ticket confirmation
 and integration handoff remain outstanding, so PR73 stays draft. Jira12137 records75 green CI.
-Next: verify76 CI and serial integration; follow Review251 integration, then carry combined
-regression into257 and reverify the final canonical combined head. Docs500 approval remains resolved. No default merge, package release,
+Next: follow Review251 integration (sprint advanced to0ebf88e; retain seed changes), then
+carry combined regression into257 and reverify the final canonical combined head. API root
+pin advances to0ebf88e only in isolated root PR127; neither251 nor257 is sprint-integrated. Docs500 approval remains resolved. No default merge, package release,
 shared migration or deployment. Overall AIN-234 objective is incomplete.
 
 
