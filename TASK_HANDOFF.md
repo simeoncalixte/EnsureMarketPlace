@@ -20,14 +20,21 @@ and labels abandoned attempts. All39 real-PG tests pass,0skips; check/build pass
 No migration. API history list/read/compare implementation and extra multi-line regression
 are in API draftPR73 at0b1bf5b6316cdf3d484372e6227f880c6e51c650. Final combined334/334
 across29suites passed at that head, including13 acceptance and2 new multi-line/cursor tests.
-A further historical multi-line guard now requires Feedback to confirm a requested positive
-version before serving stored lines; this follow-up is uncommitted and final checks/reruns
-are in progress. PR73 is kept draft until verified. Logs /private/tmp/ain251-final-regressions2.log
-and /private/tmp/ain251-multiline-regressions.log are pending, not yet passing evidence.
+Final follow-up head9b3e73928acd145c6420010f58c32a1361e07f8c checks the immutable confirmed
+API operation receipt before serving historical multi-line values, with Feedback fallback
+for legacy versions. Final format/check/build PASS. Affected history suites106pass/1fail:
+AIN-25113/13, AIN-24836/36, AIN-27228/28 and new/history regressions pass. Sole remaining
+failure is pre-existing AIN-271 rerunBackfill selecting unrelated one-time migrations;
+reproduced on integrated250 baseline22pass/1fail and reported Jira12118. Test-owned
+harness untouched. Logs /private/tmp/ain251-final-history2.log and ain271-sprint-baseline.log.
+Intermediate regressions2 run333pass/1fail used the earlier external-read guard and is
+superseded by final focused verification; do not present it as a final passing run.
+API draftPR73 CI47003923488 pending; no251 integration/Done yet. Next: inspect final CI,
+resolve any findings, integrate under current gates, then continue257 implementation.
 
 Remaining parent scope:251,252,253,254,255,256,257,259,266,267,273,495,500.
 AIN-234 has29children,16Done/13unfinished. AIN-500 docs link fix7d4857d retains source body
-and retrieval disclosure; PM permission to keep the copy in Git remains pending.
+and retrieval disclosure; PM12100 requires owner permission to keep the copy in Git; async question is pending.
 AIN-257 is next after251; unchanged independent tests e7d6d46 imported into
 /private/tmp/ain257-api-20261202, feature/AIN-257-shape-proposals, based current sprint7650cbd.
 Baseline19/19 fail on missing implementation as expected (/private/tmp/ain257-baseline.log).
