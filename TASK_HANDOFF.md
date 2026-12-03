@@ -1,5 +1,37 @@
 # Task handoff
 
+## Owner completion continuation (2026-12-03)
+
+Fresh Jira confirms AIN-251 and AIN-257 remain In Progress solely for delivery after
+Review passed and sprint integration: PR73 merge69759a4 (Jira12143), PR75 mergefe5672e
+(Jira12150). Sprint fe5672e CI47024471118 PASS. Full-workspace chat recheck on the identical
+integrated tree passes9/9 including authenticated whole-app interaction; Jira12156/log
+/private/tmp/ain257-integrated-chat.log closes Review's isolated-checkout gap.
+
+AIN-251 Review documentation nit fixed in API PR77 head9f8e1f2: merge Test branch;
+only11 README lines, full acceptance directory matches Test. CI47036222049 submissions+merge-gate
+PASS; PR77 merged serially asec5bff17796bbe649c59090cff77c129695bece0 after fresh exact-head gates.
+No application or assertion change. Worktree /private/tmp/ain251-closure-20261203.
+
+AIN-266 release candidate prepared in Shared draftPR15, branch feature/AIN-266-release-candidate,
+heada329b41, from sprint5b4543f. Only version metadata changes to0.4.0-rc.0. Fresh check/build
+PASS,507 tests PASS/4 existing skips. Archive /private/tmp/simeoncalixte-ensured-pipeline-shared-0.4.0-rc.0.tgz,
+SHA1 b7e7ed78c48f5033420736802199f9f463812c8f;176 files, only dist/README/package metadata.
+SharedPR15 CI47036540530 verify+merge-gate PASS. Owner approval pending for publishing
+exact artifact with next tag before aggregate main
+delivery. No publication, tag change or API bump. PM11967 explicitly reserves publication
+to owner; production registry audit is owner-held but DOES NOT block267 bump.
+
+Remaining In Progress scope:251/257 aggregate delivery;259 shared consumer bump/default
+delivery;266 publication/default delivery;273 final delivery/CI reconciliation (current
+sprint CI green);495 owner production audit and consumer release/default delivery.
+AIN-267 Test-ready but publication gate10948 still applies. Original UI252/253/254,
+XDS256 and end-to-end255 obligations remain; not removed from parent scope.
+Aggregate API67, Feedback11, Shared13 remain draft until the complete manifest is verified.
+No default merge, production data change, migration or deployment. AIN-234 incomplete.
+Next: obtain pending owner release decision; publish only if
+approved, then implement267 against its unchanged independent tests and verify consumers.
+
 ## AIN-257 Review 12144 resolved (2026-12-02/03)
 
 API PR75 now at 524f1f23a46263670022e9492e093e4a3be9f72c, merging current sprint
