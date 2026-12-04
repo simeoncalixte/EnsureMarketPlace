@@ -1,5 +1,24 @@
 # Task handoff
 
+## Backend run 3f9c7d21: root API pin moved to 2735f00; AIN-474 built (2026-12-04)
+
+**Root pin**
+- The root EnsuredAPI gitlink moved fead576 -> 2735f00b9ead1fea905e2d36acbbae378ac6bce6, the current API sprint/37-s02 head.
+- 2735f00 is Review's merge of API PR82 (AIN-267 pin to @simeoncalixte/ensured-pipeline-shared 0.4.0, head 619b09a). Evidence: 16/16 and 182/182; CI 47170837086 green.
+
+**AIN-474 (sprint 38 / AIN S03), EnsuredAPI half**
+- API PR83: feature/AIN-474-pricing-lines -> sprint/37-s02, head 5c123a6. Tests are tests/AIN-474 @ 211bc88, unchanged.
+- PR83 is not part of this pin.
+- There is no API sprint/38 branch yet, so PR83 targets sprint/37-s02. Review/PM should retarget it once a sprint 38 branch exists.
+- Local evidence (PG16, Feedback f8501815):
+  - format and check: 0.
+  - AIN-474: 64/64.
+  - AIN-429, 453, 467 and 474 together: 136/136.
+  - /test/submissions/: 182/182.
+- The producer half (EnsuredServices/PipelineShared) is still owner-gated (AIN-434 gap).
+
+**Not verified:** root CI and parity for this pin (AIN-489 catalog blocker known). No deployment or delivery is claimed.
+
 ## Backend run 65192e1a: root API pin moved to fead576 (2026-12-03)
 
 The backend role took this branch (feature/AIN-234-test-ready-delivery, root PR127) over from the idle agent continuation. Its last commit was 83c8914 at 05:48 UTC. This follows the run 7b1e5c2a precedent for API PR78.
