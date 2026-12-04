@@ -1,3 +1,25 @@
+## Owner-approved AIN-500 resolution (2026-12-02)
+
+AIN-500 Done after explicit owner approval “Keep the corrected copy”, recorded Jira12120.
+DocsPR27 still awaits repository review/integration. Parent17Done/12unfinished; remaining
+251,252,253,254,255,256,257,259,266,267,273,495. Earlier pending-retention notes below
+are superseded; no new wiki access or broader delivery claim.
+
+## Scope refresh: AIN-500 added (2026-12-02)
+
+Fresh Jira parent contains29 children:16 Done and13 unfinished after AIN-250
+integration. AIN-500 is newly required backend documentation review work, not an
+unrelated link. Live legacy wiki reference removed in docs PR27 at7d4857d;
+source body byte-identical and diff clean. The original wiki-API retrieval remains
+disclosed. PM confirmation that the Git copy may remain is explicitly required and
+pending;500 is In Progress, not Done. The pre-existing design/AIN-262 link is excluded
+by500's own scope. No new wiki calls were made.
+
+AIN-250 allocation conflict is resolved by owner direction. See TASK_HANDOFF and
+Jira12113 for the version-zero protocol, Feedback13 sprint integration and passing
+acceptance. Its earlier Test/PM-blocker entry is historical, not a current gate.
+AIN-251/257 remain sequenced after250 integration;267 retains compiler publication.
+
 # AIN-234 completion scope — 2026-12-02
 
 Original objective: complete every AIN-234 subtask, including required dependencies and integrated acceptance. Overall incomplete. Live issue descriptions and recent comments are in issues.json, comments.json, dependencies.json; comments supplement acceptance criteria.
@@ -12,7 +34,7 @@ Original objective: complete every AIN-234 subtask, including required dependenc
 | AIN-246 | Done | [Shape 3] Unified shape contract: section tree with sub-sections and simple/complex components (shared package) |
 | AIN-245 | Done | [Shape 2] Lock down risk-class schema authoring routes (org, role and publisher taken from the request body) |
 | AIN-244 | Done | [Shape 1] Design record: user-editable submission shape model |
-| AIN-248 | To Do | [Shape 5] Per-submission shape: derive a submission-scoped schema version from the pin, and promote it to the org template |
+| AIN-248 | Done (sprint-integrated PR69; CI215 tests) | [Shape 5] Per-submission shape: derive a submission-scoped schema version from the pin, and promote it to the org template |
 | AIN-249 | Done | [Shape 6] Rebase submission data onto a new shape version without losing values |
 | AIN-250 | To Do | [Shape 7] Create/edit-submission API: serve and validate the DB-configured shape, save a new version |
 | AIN-251 | To Do | [Shape 8] Version history API: list versions, view any version in its own shape, diff two versions |
@@ -66,3 +88,27 @@ AIN-494 Done after independent Review11960/12027, merged PR9 CI46922305609 and f
 API PR68 at23add77 implements495 consumer compatibility. Static check/build pass; unchanged route20 + new unit5 =25 pass against both released0.3.0 and local shared47d3316. CI46932578167 running. Logs saved here. CI now requires registry regression suite; package version unchanged. No deployment or production audit.
 
 Final API integration: PR68 merged into sprint atcfc0a1206b5ee82046598121a12aeaaf35a81e29 after exact-head CI46932578167 PASS (147 submissions +6 CRUD +25 registry tests; static/build/migrations/merge-gate PASS). No default merge, package publication, production audit or deployment. AIN-495 remains open.
+
+### Test-ready continuation
+
+Owner confirmed AIN-248 and AIN-306 tests-ready. AIN-306 is additional authorized
+scope (parent AIN-296), not a replacement for the AIN-234 children. Test branches
+6220d04/cab6ee8 were imported unchanged. API PR69 implements248, API PR70 implements306;
+see TASK_HANDOFF.md for current verification and integration status.
+
+Fresh remaining gates:267 needs published266 compiler plus independent Test gate
+(PM10948);250 needs248/273 integration and independent Test gate (PM10949), including
+11783 revalidation/restore and11357 detached notices.251/257 downstream.273 latest
+PM11976 makes merged-head required CI authoritative; default delivery still separate.
+No required child or dependent acceptance was dropped from scope.
+
+Final API integration: PR69 merged7959efe (CI46941416616,215 tests); PR70 merged7f20d797 (combined CI46943172765,267 tests). Root127 pins7f20d797 for consumer verification. AIN-248 Done;15/28 parent children Done. No default delivery/deployment.
+
+Root consumer blocker: PR127 draft, CI46944462395 fails component-policy parity. Existing AIN-489 API sync9492d36 contains unpublished XDS metadata; locked published registry lacks it.32 packages/27 archives integrity verified first. Keep regenerated catalogs and parity check intact; coordinate authorized XDS/Constants publication and consumer locks, then rerun root CI. This is an existing required publication dependency, not a new scope exclusion.
+
+### Backend continuation after owner request
+
+AIN-266 blank parity fix Shared14 integrated at5b4543f; CI46971200757 static/build and507 tests pass with4 pre-existing OCR skips. No package publication.
+AIN-259 platform-history consumer defect fixed in API71 at2658091, merged0ddf513. New6 real-migration route regressions (baseline4 failed/2 passed);67 targeted tests and final CI46972948903 (273 tests,merge-gate) pass. Existing Test acceptance unchanged.259 still has publication/default and250 seed obligations.
+Recovered original PM spec13860937 v1 in docs27 at5c6b2fb. features/editable-submission-shapes.md preserves source text, marks historic notes, links amendments. Posted immutable Git reference to250/251/257. Docs draft: no repoCI/merge-gate; no auto-merge readiness claim.
+Root draft127 advances API pin0ddf513. Existing489 catalog publication blocker unchanged. Next backend gates: published266 compiler/Test267 and independent Test250, followed by251/257. User backend focus does not remove any original parent child.
