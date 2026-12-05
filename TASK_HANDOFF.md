@@ -1,5 +1,41 @@
 # Task handoff
 
+## AIN-253 / AIN-574 / required AIN-577 (2026-12-05; implemented and feature-integrated; aggregate delivery pending)
+
+Requested outcome: complete nested shape editing and its additive API contracts.
+Required247/248/252/256/257/263/264/430 and parent234 refreshed; no253/574 subtasks.
+AIN-577 is an additional required dependency, not a replacement. Optional572/573,
+existing254 and broader255/full parent delivery excluded with their obligations retained.
+
+API85/86 merged through sprint/37-s02; latest139e44b907f6cc2f6024bb2b6dd220e938d51f76.
+CI47569064636 passed all required steps, none skipped; local119 real-service tests
+across16 suites and check/build passed. Contracts docs/shape-editor-contract.md.
+574/577 Pending Sprint Merge. No migration or deployment.
+
+UI66 provides the nested XDS editor, template/submission scope, staged AI acceptance,
+server preview/protection/notices, saved-version fill, reset/promotion, registry settings,
+keyboard operations, publish diffs/counts and host routes. Original25 interactions
+retained plus8 regressions; final tested head af469c25e3d10bec6021b991f4151238cc2c1878.
+UI66 merged9772d049cd0bf13d666749f7582d5ffdf2701544; CI47570311163
+build/unit/acceptance/merge-gate PASS, no skipped steps; final evidence reconciled.
+Source src/Pages/Underwriting/shapeEditor. Localcheck/build,72unit,15form,2static tests
+and66 editor plays at1280/375 pass on final provenance-label correction.
+11 affected host stories atboth widths pass. No clipped controls; existing manualdrawer
+box-only transition warnings retained. Before11032–11035 and byte-verified matching
+After11062–11069 preserved. Final af469c2 After11070–11077 byte-verified;
+matching host and AI impact/fill screenshots reviewed at both widths.
+
+Root workspacecheck,7guards,theme/package policy and published-artifact verification
+passed (32 packages/27 archives). API/UI final pins and evidence are carried by feature/AIN-253-574-delivery.
+Its root PR records final release-parity/merge-gate results and merge SHA.
+AIN-215 owner ruling explicitly says Vercel is not a required gate; release deployment
+belongs to AIN-402. No deployment claimed. Aggregate sprint PRs remain draft.
+
+Release boundary:253/574/577 use Pending Sprint Merge after verified feature/root
+integration. They are not Done or deployed. Next unfinished delivery step is the
+separately coordinated complete aggregate sprint verification/merge and authorized
+release (AIN-402). Full parent234 and sprint delivery remain incomplete.
+
 ## AIN-254 version history (2026-12-05; sprint-integrated)
 
 Objective: complete AIN-254 (the repeated254 in the request was treated as one ticket).

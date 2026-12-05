@@ -1,0 +1,334 @@
+{
+  "ranAt": "2026-12-05T21:17:09.480Z",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "widths": [
+    1280,
+    375
+  ],
+  "clipCheck": true,
+  "filters": {
+    "title": [
+      "Pages/Insurer Dashboard/Line of Business Templates",
+      "Pages/Underwriting/Submission Form/Shape Form",
+      "Pages/Insurer Dashboard/Manual Input"
+    ],
+    "id": []
+  },
+  "stories": 11,
+  "passed": 22,
+  "failed": 0,
+  "allowClip": [],
+  "warnings": [
+    {
+      "id": "pages-insurer-dashboard-manual-input--permission-denied",
+      "width": 375,
+      "warning": "AC1 warning (box-only overflow) at 375px: div#storybook-root > div > aside[aria-label=\"Submission overview\"] (overflow-x: hidden, scrollWidth 230 > clientWidth 199); no text or control outside its visible box"
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--permission-denied",
+      "width": 375,
+      "warning": "AC1 warning (box-only overflow) at 375px: div#_r_0_ (overflow-x: hidden, scrollWidth 303 > clientWidth 143); no text or control outside its visible box"
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--loading-input",
+      "width": 375,
+      "warning": "AC1 warning (box-only overflow) at 375px: div#_r_0_ (overflow-x: hidden, scrollWidth 303 > clientWidth 62); no text or control outside its visible box"
+    }
+  ],
+  "results": [
+    {
+      "id": "pages-insurer-dashboard-line-of-business-templates--default",
+      "title": "Pages/Insurer Dashboard/Line of Business Templates",
+      "name": "Default",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-line-of-business-templates--default",
+      "title": "Pages/Insurer Dashboard/Line of Business Templates",
+      "name": "Default",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--saved-without-pipeline",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Saved Without Pipeline",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--saved-without-pipeline",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Saved Without Pipeline",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--edit-without-pipeline",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Edit Without Pipeline",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--edit-without-pipeline",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Edit Without Pipeline",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--save-failure-retry",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Save Failure Retry",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--save-failure-retry",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Save Failure Retry",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--permission-denied",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Permission Denied",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--permission-denied",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Permission Denied",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "AC1 warning (box-only overflow) at 375px: div#storybook-root > div > aside[aria-label=\"Submission overview\"] (overflow-x: hidden, scrollWidth 230 > clientWidth 199); no text or control outside its visible box",
+        "AC1 warning (box-only overflow) at 375px: div#_r_0_ (overflow-x: hidden, scrollWidth 303 > clientWidth 143); no text or control outside its visible box"
+      ],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--incomplete-draft",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Incomplete Draft",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--incomplete-draft",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Incomplete Draft",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--loading-input",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Loading Input",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-insurer-dashboard-manual-input--loading-input",
+      "title": "Pages/Insurer Dashboard/Manual Input",
+      "name": "Loading Input",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "AC1 warning (box-only overflow) at 375px: div#_r_0_ (overflow-x: hidden, scrollWidth 303 > clientWidth 62); no text or control outside its visible box"
+      ],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-submission-form-shape-form--edit-submitted",
+      "title": "Pages/Underwriting/Submission Form/Shape Form",
+      "name": "Edit Submitted",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-submission-form-shape-form--edit-submitted",
+      "title": "Pages/Underwriting/Submission Form/Shape Form",
+      "name": "Edit Submitted",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-submission-form-shape-form--quoted-supersede",
+      "title": "Pages/Underwriting/Submission Form/Shape Form",
+      "name": "Quoted Supersede",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-submission-form-shape-form--quoted-supersede",
+      "title": "Pages/Underwriting/Submission Form/Shape Form",
+      "name": "Quoted Supersede",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-submission-form-shape-form--bound-read-only",
+      "title": "Pages/Underwriting/Submission Form/Shape Form",
+      "name": "Bound Read Only",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-submission-form-shape-form--bound-read-only",
+      "title": "Pages/Underwriting/Submission Form/Shape Form",
+      "name": "Bound Read Only",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-submission-form-shape-form--values-failed",
+      "title": "Pages/Underwriting/Submission Form/Shape Form",
+      "name": "Values Failed",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-submission-form-shape-form--values-failed",
+      "title": "Pages/Underwriting/Submission Form/Shape Form",
+      "name": "Values Failed",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    }
+  ]
+}
