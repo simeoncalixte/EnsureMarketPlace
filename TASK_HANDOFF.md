@@ -1,5 +1,43 @@
 # Task handoff
 
+## AIN-264 authorized publication and design waiver (2026-12-05; package published)
+
+Owner explicitly waived pre-publication Design Review and requested publication to
+unblock pending tickets, with non-blocking design improvement follow-ups. This
+supersedes earlier design-review/release holds; remaining CI/release gates retained.
+Created AIN-572 (comparison layouts) and AIN-573 (proposal selection), linked to264
+and254/253 respectively. Actual baseline Before screenshots attached and byte-verified;
+review ACs include measurable findings, matching After/interaction evidence for any
+improvements. Receipts: output/ain-264-publication/design-followups.json. Jira12433.
+
+PR83 integrated to sprint1bb051e after final head3289ec8 CI/static checks and packed
+consumer2/2 PASS. Full local run had one npm-cache sandbox failure, resolved by a
+writable cache/network-enabled packed test; no code assertion failure. Actual sibling
+schema-registry and component-policy CLI checks now PASS against remote API/UI/Shared
+sprint catalogs and Constants/main (no Constants sprint branch). Original45/45 plays
+and visuals remain applicable: merged upstream changed release notes only.
+
+Release PR84 integrated to2e4f876507224f102c299f9315d1c85a4b98433c. Final release
+lint,typecheck:stories,format,build/npm test156PASS/1existing skip; package and
+Storybook CI47550097569/47550097641 plus merge-gate PASS. Tag v0.9.0-rc.1 pushed on
+that merge, whose tree equals tested c7eea46. Publication47550388858 SUCCESS; independently downloaded package verifies SHA1
+3dc4f0bdca8c2332ee5fd5d0bca5d00ca74d2e47 and SHA512. Public JS/types export
+and registry entry verified. Evidence output/ain-264-publication/published-evidence.json.
+Use next; existing latest0.8.0 confirmed through authenticated registry lookup.
+XDS73 remains draft; no default merge or application deployment.
+
+UI consumer PR62 at2dd8a54 pins the verified registry artifact; local check,71unit,
+14submission tests,build and Vite public import/render PASS. Remote unit/build/
+acceptance/merge-gate47550757592 PASS. UI62 merged307b505e09c0f83f695e35e0e325a44ee7cd29ad.
+Separate Vercel preview failed (as on prior sprint PR); no deployment claimed.
+Next: update root consumer pin and verify exact-head published-package parity. Isolated
+/private/tmp/ain264-ui-release.
+XDS checkout /private/tmp/ain264-xds; logs /private/tmp/ain264-release-*.log.
+Publication and UI sprint consumer integration are verified complete; root pin pending and
+AIN-253/254 host workflows remain unfinished.
+
+
+
 ## AIN-430 / AIN-489 consumer delivery (2026-12-05; incomplete)
 
 Objective: complete AIN-430, including required child AIN-489. Fresh Jira and
