@@ -1,5 +1,42 @@
 # Task handoff
 
+## AIN-575 / AIN-576 priority resolution (2026-12-05)
+
+Owner prioritized575/576 before253/254. Both prerequisite implementations are verified
+and integrated into canonical sprint branches. No subtasks were present. Parent234,
+574 and the253/254 host workflows remain unfinished;572/573 are optional improvements.
+
+Shared PR17 mergedfacb4c3584734ba431dca0a7447a3432d2e187ad;0.4.1 published through
+47556095636 and independently SHA1/SHA512 verified.520tests PASS/4existing skips;
+check/build and verify/merge-gate PASS. New currency schemas preserve decimal strings;
+stored numeric schemas are immutable and legacy precision is explicitly distinguished.
+
+API PR84 merged dfeacaf4069e94c554b957696c0a507087c04907 from tested9e22a6b.
+Current required CI47557970226 and every mandatory suite PASS; localcheck/build and
+102/102 real-service tests PASS. Registry0.4.1 dedupes across pipeline consumers.
+History now projects per-line immutable metadata, effective actor/version provenance,
+abandoned attempts, moved/detached changes and typed effects. Restore validates source,
+current shape, type/currency, row identity, permissions, expectedVersion and retry IDs.
+Explicit compatible-field remapping and numeric AI IDs remain backward-compatible;
+requestedByName/acceptedByName are additive. Contract: API docs/submission-history-contract.md.
+
+UI PR63 merged75b14be4a3d39a67eb577534dadf882d48ce8969 from1e7a74c. Required
+CI47556363719, check/build,15submission tests and2moneyinteraction stories PASS.
+The adapter reads currency constraints without rounding or mutating source definitions.
+Separate Vercel preview failed; no deployment claimed. Existing253/254 baseline
+screenshots remain on their tickets; no new host workflow is claimed here.
+
+This workspace change pins the verified API/UI sprint merges. Local workspacecheck,
+7guard tests and artifact verification PASS:32installed packages,27integrity-checked
+archives, matching component inventories. Evidence: output/ain-575-576/evidence.json.
+No database migration or application deployment. Aggregate sprint-to-default delivery
+remains pending. Next:574 then253/254 implementations, full interaction/visual evidence
+and final aggregate acceptance. Downstream254 fixture corrections remain in its own
+feature branch67f0802/8dcee41, with owner authorization retained.
+
+Worktrees: /private/tmp/ain576-shared, /private/tmp/ain575-api, /private/tmp/ain576-ui,
+/private/tmp/ain575-root. Tests used disposable PostgreSQL15439 and Feedbackf850181.
+
 ## AIN-264 authorized publication and design waiver (2026-12-05; package published)
 
 Owner explicitly waived pre-publication Design Review and requested publication to
