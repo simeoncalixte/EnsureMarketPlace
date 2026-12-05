@@ -7,7 +7,14 @@
     "default": "08ed2cf47221c1b92c8413136e0785f792482b99",
     "sprintBase": "75b14be4a3d39a67eb577534dadf882d48ce8969",
     "merge": "49f9013f7cea2f52e95c61d2109d242f63677243",
-    "ci": "https://github.com/simeoncalixte/EnsuredUI/actions/runs/47562383084"
+    "ci": "https://github.com/simeoncalixte/EnsuredUI/actions/runs/47562383084",
+    "documentation": {
+      "pr": 65,
+      "head": "3c696dea314f585354a7793d1635638669f9af34",
+      "merge": "470f0bd4a383fc24984b0b663a6b75451d4fd7e2",
+      "ci": "https://github.com/simeoncalixte/EnsuredUI/actions/runs/47563116034",
+      "runtimeChanged": false
+    }
   },
   "checks": {
     "check": "pass",
@@ -211,13 +218,16 @@
     "AIN-234": "Parent-wide remaining work is not claimed complete."
   },
   "deployment": "None; optional Vercel preview failed. No migrations or package release.",
-  "delivery": "UI feature merged to sprint; workspace pin integration pending. Aggregate UI53/root125 remain draft.",
+  "delivery": "Runtime feature and workspace pin sprint-integrated; final pin includes the documentation-only verification-command correction. Aggregate UI53/root125 remain draft; no deployment.",
   "workspace": {
     "registryPackages": 32,
     "registryArchives": 27,
     "check": "pass",
     "guards": 7,
     "theme": "pass",
-    "pinIntegration": "pending"
+    "runtimePR": 131,
+    "runtimeMerge": "cc78b7b2a3a1c3cb41919ee6968977f36b6a973b",
+    "runtimeCI": "https://github.com/simeoncalixte/EnsureMarketPlace/actions/runs/47562899021",
+    "pin": "470f0bd4a383fc24984b0b663a6b75451d4fd7e2"
   }
 }

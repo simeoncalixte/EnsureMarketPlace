@@ -1,41 +1,46 @@
 # Task handoff
 
-## AIN-254 version history (2026-12-05; UI sprint-integrated)
+## AIN-254 version history (2026-12-05; sprint-integrated)
 
-Owner requested “Complete AIN-254 and 254”; treated as one ticket. Fresh Jira254 is
-In Progress with no subtasks. Required250/251/252/256/264/393/575/576 are reused;
-parent234 criteria for immutable history, permissions, validation and concurrency
-remain applicable.253/574 are separate editor work,572 non-blocking,255 broader
-combined E2E. None is silently marked complete or replaced by this implementation.
+Objective: complete AIN-254 (the repeated254 in the request was treated as one ticket).
+Fresh Jira scope has no subtasks. Required foundations: AIN-250/251/252/256/264/393/575/576.
+Parent234's history, authorization, validation and concurrency criteria apply. Separate
+AIN-253/574 editor work, optional572 and broader255 E2E are not replaced or closed.
 
-UI PR64 targets canonical sprint37-s02 from main08ed2cf/sprint75b14be; final tested
-headc97a488. New submissionHistory modules provide paginated ledger, current/abandoned,
-human/AI provenance, own-pin Shape9 rendering (including per-line pins), server diff,
-exact money, URL state, detached flags and guarded new-version restore. Host header
-and Shape9 links reach the authenticated route. Restores retain stable source/target,
-expectedVersion/operationId, retry payload, explicit supersession consent and read-only
-permissions. Versions are never overwritten. Combined old branchb73fe05/PR61 and
-AIN253 tests remain intact;254-only branch adopts254 tests without excluding any
-suite present in the sprint base. Authorized matcher corrections are documented in
-its acceptance README; behavioral/payload assertions remain.
+UI PR64 merged49f9013 from testedc97a488; mandatory CI47562383084 passed every suite
+and merge-gate, including29/29 AIN-254 plays. Workspace runtime pin PR131 mergedcc78b7b
+with release-parity/merge-gate47562899021 passing. UI PR65 merged470f0bd after all
+mandatory CI47563116034 passed; it only corrects the README command to expect29 stories.
+The workspace pin now includes that documentation correction; runtime source is unchanged.
 
-Local check/build PASS;72unit,15submissions,2static tests PASS;29history stories at
-1280/375=58/58PASS;10host stories at both widths=20/20PASS. No clipping opt-outs;
-3host drawer-animation box-only warnings contain no clipped text/actions. Source
-XDS audit0errors/3expected data-container warnings. Theme/package/workspace guards
-PASS. Final UI CI47562383084 mandatory build/unit/acceptance/merge-gate PASS; PR64 merged49f9013f7cea2f52e95c61d2109d242f63677243. Merge tree equals testedc97a488. Workspace registry verification PASS:32packages/27archives. Workspace pin integration remains pending.
+Implementation: src/Pages/Underwriting/submissionHistory in EnsuredUI provides the
+paginated immutable ledger, human/AI provenance, abandoned attempts, local/UTC times,
+per-line pins, own-pin Shape9 views, server comparison, exact money and URL state.
+Restore uses server-authorized coordinates, expectedVersion and operationId, preserves
+retry payloads, handles conflicts and confirms supersession. Host header and Shape9
+links are visible at both widths. Saved versions are never overwritten. Old combined
+branchb73fe05/PR61 and AIN-253 tests remain intact; no sprint-base suite was removed.
+Authorized matcher corrections preserve values, provenance and submitted payloads.
 
-Before25411036/11037 plus host11038/11039; matching After and workflow states11040–11061,
-all22downloaded byte-identically. Synthetic,dark,100%zoom,top scroll,system fonts,
-1280x900/375x900. See task-evidence/ain-254-delivery.json for exact mapping and hashes.
-Actual history/compare/prior/mobile host captures visually reviewed. Shape9's existing
-unsupported-field fallback preserves the percentage fixture's value explicitly.
+Verification: check/build PASS;72 unit,15 submission and2 static acceptance tests PASS.
+29 history stories at1280/375:58/58 PASS.10 affected host/form stories:20/20 PASS.
+No clipping opt-outs;3 existing drawer-animation box-only warnings contain no clipped
+text/actions. XDS audit:0 errors,3 expected data-container warnings. Workspace check,
+7 guards, theme/package checks and registry verification PASS (32 packages/27 archives).
+Backend575/576 inputs are unchanged; their102 real-service tests remain separate evidence.
 
-No database migration, application deployment or package release. Optional Vercel
-preview failed. UI aggregate53/root125 stay draft for the complete sprint; overall
-release delivery and parent234 remain incomplete. Next: mandatory final-head CI,
-root UI pin integration, Jira transition/evidence.
+Before11036/11037 (ShapeForm) and11038/11039 (manual host) remain attached. Matching
+After11060/11061 and11058/11059 plus workflow states11040–11057 were visually reviewed;
+all22 After files downloaded byte-identically. Settings:1280x900/375x900,dark,100%zoom,
+top scroll,synthetic,no account,system fonts. Exact mapping/hashes and commands are in
+task-evidence/ain-254-delivery.json and output/ain-254-completion. Existing Shape9's
+unsupported percentage control explicitly preserves its value in the historical fixture.
 
+No migration, package release or application deployment. Optional Vercel preview failed.
+AIN-254 is ready for Pending Sprint Merge, not Done. Full release delivery and parent234
+remain incomplete. Next: finish outstanding committed sprint work, verify the combined
+aggregate UI53/root125 heads and deliver in dependency order. Keep those aggregates draft
+until their full acceptance criteria are met; do not treat this feature's CI as sprint delivery.
 
 ## AIN-575 / AIN-576 priority resolution (2026-12-05)
 
