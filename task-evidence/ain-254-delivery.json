@@ -1,0 +1,223 @@
+{
+  "issue": "AIN-254",
+  "objective": "Complete immutable submission version history, own-pin prior views, server comparisons and safe detached restoration.",
+  "ui": {
+    "pr": "https://github.com/simeoncalixte/EnsuredUI/pull/64",
+    "head": "c97a4886cc190da3b5f44acc88062382f48bc022",
+    "default": "08ed2cf47221c1b92c8413136e0785f792482b99",
+    "sprintBase": "75b14be4a3d39a67eb577534dadf882d48ce8969",
+    "merge": "49f9013f7cea2f52e95c61d2109d242f63677243",
+    "ci": "https://github.com/simeoncalixte/EnsuredUI/actions/runs/47562383084"
+  },
+  "checks": {
+    "check": "pass",
+    "unit": 72,
+    "submissions": 15,
+    "staticAcceptance": 2,
+    "historyInteractions": {
+      "stories": 29,
+      "runs": 58,
+      "passed": 58,
+      "widths": [
+        1280,
+        375
+      ]
+    },
+    "hostInteractions": {
+      "stories": 10,
+      "runs": 20,
+      "passed": 20,
+      "widths": [
+        1280,
+        375
+      ],
+      "warnings": [
+        {
+          "id": "pages-insurer-dashboard-manual-input--permission-denied",
+          "width": 375,
+          "warning": "AC1 warning (box-only overflow) at 375px: div#storybook-root > div > aside[aria-label=\"Submission overview\"] (overflow-x: hidden, scrollWidth 230 > clientWidth 199); no text or control outside its visible box"
+        },
+        {
+          "id": "pages-insurer-dashboard-manual-input--permission-denied",
+          "width": 375,
+          "warning": "AC1 warning (box-only overflow) at 375px: div#_r_0_ (overflow-x: hidden, scrollWidth 303 > clientWidth 143); no text or control outside its visible box"
+        },
+        {
+          "id": "pages-insurer-dashboard-manual-input--loading-input",
+          "width": 375,
+          "warning": "AC1 warning (box-only overflow) at 375px: div#_r_0_ (overflow-x: hidden, scrollWidth 303 > clientWidth 45); no text or control outside its visible box"
+        }
+      ]
+    }
+  },
+  "screenshots": {
+    "before": [
+      "11036",
+      "11037",
+      "11038",
+      "11039"
+    ],
+    "after": [
+      {
+        "id": "11040",
+        "filename": "After-c97a488-acceptance-ain-254--compare-across-shape-change-1280.png",
+        "sha256": "94a780e8535d8a5cfa6078d86afc26fe9ce4c2ae64aede92f477f36d4c85616f",
+        "verified": true
+      },
+      {
+        "id": "11041",
+        "filename": "After-c97a488-acceptance-ain-254--compare-across-shape-change-375.png",
+        "sha256": "268eb3aabf83eee29c9ec6fd3afb08a26edd419cc521aa9cec15c4d750c92ad2",
+        "verified": true
+      },
+      {
+        "id": "11042",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-1280.png",
+        "sha256": "dcb46cc9275fa2bed4e45df98338d73fee760a74edf87913c39d9694b2782388",
+        "verified": true
+      },
+      {
+        "id": "11043",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-375.png",
+        "sha256": "164aa4beaecb1ce07189a303d4a8c0e429ffa708d6f787971021cbb372c60269",
+        "verified": true
+      },
+      {
+        "id": "11044",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-abandoned-1280.png",
+        "sha256": "5c0ad9d1f1b511a7b23a6900c214f3a0a75ad421390c5fed03cf5fbabbd575e3",
+        "verified": true
+      },
+      {
+        "id": "11045",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-abandoned-375.png",
+        "sha256": "8c34493f2aa72fdd10d54886850adf6ac39c84cd7d117d607099d27eae70eff0",
+        "verified": true
+      },
+      {
+        "id": "11046",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-ai-provenance-1280.png",
+        "sha256": "ddf8975c078adc31e0d871a3458b4f24a141dd4473fb6799213157e09732f4e5",
+        "verified": true
+      },
+      {
+        "id": "11047",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-ai-provenance-375.png",
+        "sha256": "8c34493f2aa72fdd10d54886850adf6ac39c84cd7d117d607099d27eae70eff0",
+        "verified": true
+      },
+      {
+        "id": "11048",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-draft-values-detached-flag-1280.png",
+        "sha256": "de99647a9d6504983106f1b758970c0608c9885926dd60d2b9f49844c8d4f8c6",
+        "verified": true
+      },
+      {
+        "id": "11049",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-draft-values-detached-flag-375.png",
+        "sha256": "e918a4185889262614332eef35acd755113eb532169b8c7ab4625dca39875bd6",
+        "verified": true
+      },
+      {
+        "id": "11050",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-no-detached-flag-1280.png",
+        "sha256": "c88909ae01d36109cdec78baebfb27dcaf3826e56210b4f97636fb22750d9553",
+        "verified": true
+      },
+      {
+        "id": "11051",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-no-detached-flag-375.png",
+        "sha256": "4f7e97ca3d991d24d6687ac2210d857478ac91ae55f19259450ff8446997c099",
+        "verified": true
+      },
+      {
+        "id": "11052",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-values-detached-flag-1280.png",
+        "sha256": "f44b19d490474cdd19fc015789762880f6ac4972929d3e3c3a3df741ec59aeaf",
+        "verified": true
+      },
+      {
+        "id": "11053",
+        "filename": "After-c97a488-acceptance-ain-254--ledger-values-detached-flag-375.png",
+        "sha256": "e1563bb808a0a7800b051c91cc3000567d0efc8e41131ddf4feda10ba7fe9620",
+        "verified": true
+      },
+      {
+        "id": "11054",
+        "filename": "After-c97a488-acceptance-ain-254--prior-version-own-pin-1280.png",
+        "sha256": "4aefd659ee3677c2006c131f4d0b640129cd9957b3c836dbe72fe139ca2d16c1",
+        "verified": true
+      },
+      {
+        "id": "11055",
+        "filename": "After-c97a488-acceptance-ain-254--prior-version-own-pin-375.png",
+        "sha256": "04b572ba24c3db83290bf5f7715b8e9c1c93b6cf7ab32cb2e19dba72b3d5232c",
+        "verified": true
+      },
+      {
+        "id": "11056",
+        "filename": "After-c97a488-acceptance-ain-254--restore-detached-enabled-1280.png",
+        "sha256": "41bb13062837b3702b2af5feda6dc39281295a51f33f8969405be367d2dfa7cb",
+        "verified": true
+      },
+      {
+        "id": "11057",
+        "filename": "After-c97a488-acceptance-ain-254--restore-detached-enabled-375.png",
+        "sha256": "0d50077be9b2b0f28bbe4507c362cd5a75a1773d022f6ef7e598c6483aa0819b",
+        "verified": true
+      },
+      {
+        "id": "11058",
+        "filename": "After-c97a488-pages-insurer-dashboard-manual-input--saved-without-pipeline-1280.png",
+        "sha256": "fc461f4aded55dd6f645067c9cc04f2008dc7a53081f1db93e25e1fd5f52b005",
+        "verified": true
+      },
+      {
+        "id": "11059",
+        "filename": "After-c97a488-pages-insurer-dashboard-manual-input--saved-without-pipeline-375.png",
+        "sha256": "97f4a08bab33e1288916dd426848bce561a424479897a807d0bc973c2afca7b9",
+        "verified": true
+      },
+      {
+        "id": "11060",
+        "filename": "After-c97a488-pages-underwriting-submission-form-shape-form--edit-submitted-1280.png",
+        "sha256": "81f2a0e6f7da7592868f50caffcd671819805ae404856ad21a099826b80b0b34",
+        "verified": true
+      },
+      {
+        "id": "11061",
+        "filename": "After-c97a488-pages-underwriting-submission-form-shape-form--edit-submitted-375.png",
+        "sha256": "8e1b886d79ba6d644b28768db12bc57ea4c406380960a41a80d13cb9b353b0bc",
+        "verified": true
+      }
+    ],
+    "settings": "1280x900/375x900, dark, 100% zoom, top scroll, synthetic, no account, system fonts"
+  },
+  "required": [
+    "AIN-250",
+    "AIN-251",
+    "AIN-252",
+    "AIN-256",
+    "AIN-264",
+    "AIN-393",
+    "AIN-575",
+    "AIN-576"
+  ],
+  "excluded": {
+    "AIN-253": "Separate shape-editor workflow; preserved on original branch and PR61.",
+    "AIN-574": "Only required for253.",
+    "AIN-572": "Explicitly non-blocking design follow-up.",
+    "AIN-255": "Broader combined E2E, not replaced by these UI stories.",
+    "AIN-234": "Parent-wide remaining work is not claimed complete."
+  },
+  "deployment": "None; optional Vercel preview failed. No migrations or package release.",
+  "delivery": "UI feature merged to sprint; workspace pin integration pending. Aggregate UI53/root125 remain draft.",
+  "workspace": {
+    "registryPackages": 32,
+    "registryArchives": 27,
+    "check": "pass",
+    "guards": 7,
+    "theme": "pass",
+    "pinIntegration": "pending"
+  }
+}

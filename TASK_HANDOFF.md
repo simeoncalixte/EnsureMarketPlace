@@ -1,5 +1,42 @@
 # Task handoff
 
+## AIN-254 version history (2026-12-05; UI sprint-integrated)
+
+Owner requested “Complete AIN-254 and 254”; treated as one ticket. Fresh Jira254 is
+In Progress with no subtasks. Required250/251/252/256/264/393/575/576 are reused;
+parent234 criteria for immutable history, permissions, validation and concurrency
+remain applicable.253/574 are separate editor work,572 non-blocking,255 broader
+combined E2E. None is silently marked complete or replaced by this implementation.
+
+UI PR64 targets canonical sprint37-s02 from main08ed2cf/sprint75b14be; final tested
+headc97a488. New submissionHistory modules provide paginated ledger, current/abandoned,
+human/AI provenance, own-pin Shape9 rendering (including per-line pins), server diff,
+exact money, URL state, detached flags and guarded new-version restore. Host header
+and Shape9 links reach the authenticated route. Restores retain stable source/target,
+expectedVersion/operationId, retry payload, explicit supersession consent and read-only
+permissions. Versions are never overwritten. Combined old branchb73fe05/PR61 and
+AIN253 tests remain intact;254-only branch adopts254 tests without excluding any
+suite present in the sprint base. Authorized matcher corrections are documented in
+its acceptance README; behavioral/payload assertions remain.
+
+Local check/build PASS;72unit,15submissions,2static tests PASS;29history stories at
+1280/375=58/58PASS;10host stories at both widths=20/20PASS. No clipping opt-outs;
+3host drawer-animation box-only warnings contain no clipped text/actions. Source
+XDS audit0errors/3expected data-container warnings. Theme/package/workspace guards
+PASS. Final UI CI47562383084 mandatory build/unit/acceptance/merge-gate PASS; PR64 merged49f9013f7cea2f52e95c61d2109d242f63677243. Merge tree equals testedc97a488. Workspace registry verification PASS:32packages/27archives. Workspace pin integration remains pending.
+
+Before25411036/11037 plus host11038/11039; matching After and workflow states11040–11061,
+all22downloaded byte-identically. Synthetic,dark,100%zoom,top scroll,system fonts,
+1280x900/375x900. See task-evidence/ain-254-delivery.json for exact mapping and hashes.
+Actual history/compare/prior/mobile host captures visually reviewed. Shape9's existing
+unsupported-field fallback preserves the percentage fixture's value explicitly.
+
+No database migration, application deployment or package release. Optional Vercel
+preview failed. UI aggregate53/root125 stay draft for the complete sprint; overall
+release delivery and parent234 remain incomplete. Next: mandatory final-head CI,
+root UI pin integration, Jira transition/evidence.
+
+
 ## AIN-575 / AIN-576 priority resolution (2026-12-05)
 
 Owner prioritized575/576 before253/254. Both prerequisite implementations are verified
