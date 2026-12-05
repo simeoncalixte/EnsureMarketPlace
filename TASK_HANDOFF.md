@@ -1,5 +1,34 @@
 # Task handoff
 
+## AIN-430 / AIN-489 consumer delivery (2026-12-05; incomplete)
+
+Objective: complete AIN-430, including required child AIN-489. Fresh Jira and
+GitHub reconciliation confirms XDS64, API64, Shared11 and UI52 are sprint-integrated.
+All three current sprint registry copies equal the XDS sprint projection and the
+released XDS0.9.0-rc.0 projection. Existing Before attachments10734–10737 and
+After10749–10752 remain on AIN-430; registry plays and review evidence are recorded
+in Jira11925 and489/12005. PM11895 accepted requested-coverage summary copy.
+
+Required scope: summaries/placement validator, generator description preservation,
+registry documentation/plays, coordinated consumer parity, release and final default
+delivery. AIN-253 is a downstream palette consumer, not a prerequisite; its editor
+implementation is excluded. Unrelated sprint features remain governed by their own
+acceptance criteria and are not declared complete here.
+
+Root PR127 current2f269f9 fails release-parity run47416758633 because its UI gitlink
+7975894 predates the XDS prerelease pin. This branch pins UI2026ace (current sprint,
+XDS0.9.0-rc.0) and API2735f00 (same current API pin as PR127), retaining the strict
+catalog equality check. Root baseline sprint2848ecf already contains default main.
+No package source, product UI, migration or deployment changes.
+
+Verification: current remote API/UI/Shared catalogs match current XDS and released
+registry projections. Root CI on this new combination is pending. Full aggregate
+sprint-to-default delivery remains blocked by the complete sprint acceptance gate;
+XDS73 and the other aggregate PRs stay draft. Neither430 nor489 is Done.
+Next: run exact-head root gates, integrate the pin correction if eligible, then
+retain final default delivery and aggregate verification as unfinished obligations.
+
+
 ## AIN-234 all-subtask completion checkpoint (2026-12-02; incomplete)
 
 Owner objective: complete ALL AIN-234 subtasks. Fresh Jira audit found28 children;
