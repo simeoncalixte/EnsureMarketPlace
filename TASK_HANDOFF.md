@@ -1,6 +1,6 @@
 # Task handoff
 
-## AIN-253 / AIN-574 / required AIN-577 (2026-12-05; feature integration complete; workspace pin pending)
+## AIN-253 / AIN-574 / required AIN-577 (2026-12-05; implemented and feature-integrated; aggregate delivery pending)
 
 Requested outcome: complete nested shape editing and its additive API contracts.
 Required247/248/252/256/257/263/264/430 and parent234 refreshed; no253/574 subtasks.
@@ -26,12 +26,15 @@ After11062–11069 preserved. Final af469c2 After11070–11077 byte-verified;
 matching host and AI impact/fill screenshots reviewed at both widths.
 
 Root workspacecheck,7guards,theme/package policy and published-artifact verification
-passed (32 packages/27 archives). API/UI final pins prepared; root PR/CI integration pending.
+passed (32 packages/27 archives). API/UI final pins and evidence are carried by feature/AIN-253-574-delivery.
+Its root PR records final release-parity/merge-gate results and merge SHA.
 AIN-215 owner ruling explicitly says Vercel is not a required gate; release deployment
 belongs to AIN-402. No deployment claimed. Aggregate sprint PRs remain draft.
 
-Next: root pin/evidence PR and CI integration; then final Jira253 reconciliation.
-Overall objective incomplete until those remaining steps pass.
+Release boundary:253/574/577 use Pending Sprint Merge after verified feature/root
+integration. They are not Done or deployed. Next unfinished delivery step is the
+separately coordinated complete aggregate sprint verification/merge and authorized
+release (AIN-402). Full parent234 and sprint delivery remain incomplete.
 
 ## AIN-254 version history (2026-12-05; sprint-integrated)
 
