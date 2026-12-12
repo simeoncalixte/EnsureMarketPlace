@@ -7,6 +7,7 @@
     "submission:preview": "npm --prefix SubmissionUI run preview",
     "start:api": "npm --prefix EnsuredAPI run dev",
     "test": "npm run pipeline:test-gate && node scripts/test-api.mjs",
+    "api:drift": "node scripts/test-api.mjs --run \"npm --prefix EnsuredAPI run schema:drift\"",
     "test:api": "node scripts/test-api.mjs",
     "test:channels": "npm --prefix channels test",
     "test:all": "npm run test && npm run test:channels",

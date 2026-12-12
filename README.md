@@ -37,6 +37,14 @@ this wrapper and still require explicitly configured test database credentials.
 Other services retain their explicit root scripts, such as `test:auth` and
 `network:test`; the default command does not run every service's tests.
 
+`npm run api:drift` runs the EnsuredAPI schema drift check (AIN-623) the same way CI
+does: `scripts/test-api.mjs --run "<cmd>"` starts the same disposable PostgreSQL 16
+on a random port and runs the command instead of Jest, so it never touches port
+5432. The check applies only the EnsuredAPI migrations to the empty database,
+compares the result with the models and `EnsuredAPI/db-contract/raw-tables.json`,
+and fails on any difference not listed, with a ticket, in
+`EnsuredAPI/db-contract/drift-allowlist.json`.
+
 ---
 
 # EnsureMarketPlace
