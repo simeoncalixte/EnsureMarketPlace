@@ -43,12 +43,16 @@ exit 0
 function runTestApi(args) {
   const docker = stubDocker();
   const out = path.join(docker.dir, 'env.json');
-  const result = spawnSync(process.execPath, [path.join(root, 'scripts/test-api.mjs'), ...args(out)], {
-    cwd: root,
-    env: { ...process.env, PATH: `${docker.dir}${path.delimiter}${process.env.PATH}` },
-    encoding: 'utf8',
-    timeout: 60_000,
-  });
+  const result = spawnSync(
+    process.execPath,
+    [path.join(root, 'scripts/test-api.mjs'), ...args(out)],
+    {
+      cwd: root,
+      env: { ...process.env, PATH: `${docker.dir}${path.delimiter}${process.env.PATH}` },
+      encoding: 'utf8',
+      timeout: 60_000,
+    },
+  );
 
   return { result, out, calls: readFileSync(docker.log, 'utf8') };
 }
@@ -95,7 +99,9 @@ test('the --run command exit code is the runner exit code, and the database is s
 });
 
 test('root package.json api:drift runs EnsuredAPI schema:drift through scripts/test-api.mjs --run', () => {
-  const script = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8')).scripts?.['api:drift'];
+  const script = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8')).scripts?.[
+    'api:drift'
+  ];
 
   assert.ok(script, 'root package.json has an "api:drift" script');
   assert.match(script, /scripts\/test-api\.mjs/);
