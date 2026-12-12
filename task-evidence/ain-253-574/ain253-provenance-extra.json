@@ -1,0 +1,233 @@
+{
+  "ranAt": "2026-12-05T21:16:42.365Z",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "widths": [
+    1280,
+    375
+  ],
+  "clipCheck": true,
+  "filters": {
+    "title": [
+      "Pages/Underwriting/Shape editor"
+    ],
+    "id": []
+  },
+  "stories": 8,
+  "passed": 16,
+  "failed": 0,
+  "allowClip": [],
+  "warnings": [],
+  "results": [
+    {
+      "id": "pages-underwriting-shape-editor--accept-then-fill-nested-section",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Accept Then Fill Nested Section",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--accept-then-fill-nested-section",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Accept Then Fill Nested Section",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--empty-form",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Empty Form",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--empty-form",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Empty Form",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--loading",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Loading",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--loading",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Loading",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--load-failure-retry",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Load Failure Retry",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--load-failure-retry",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Load Failure Retry",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--reset-stages-without-writing",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Reset Stages Without Writing",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--reset-stages-without-writing",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Reset Stages Without Writing",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--promote-requires-confirmation",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Promote Requires Confirmation",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--promote-requires-confirmation",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Promote Requires Confirmation",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--save-requires-detachment-confirmation",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Save Requires Detachment Confirmation",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--save-requires-detachment-confirmation",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Save Requires Detachment Confirmation",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--proposal-preview-does-not-accept",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Proposal Preview Does Not Accept",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "pages-underwriting-shape-editor--proposal-preview-does-not-accept",
+      "title": "Pages/Underwriting/Shape editor",
+      "name": "Proposal Preview Does Not Accept",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "ranAt": "2026-12-05T21:16:36.909Z",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "widths": [
+    1280,
+    375
+  ],
+  "clipCheck": true,
+  "filters": {
+    "title": [
+      "Acceptance/AIN-253"
+    ],
+    "id": []
+  },
+  "stories": 25,
+  "passed": 50,
+  "failed": 0,
+  "allowClip": [],
+  "warnings": [],
+  "results": [
+    {
+      "id": "acceptance-ain-253--add-repeatable-section-with-table",
+      "title": "Acceptance/AIN-253",
+      "name": "Add Repeatable Section With Table",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--add-repeatable-section-with-table",
+      "title": "Acceptance/AIN-253",
+      "name": "Add Repeatable Section With Table",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--add-repeatable-sub-section-inside-repeatable",
+      "title": "Acceptance/AIN-253",
+      "name": "Add Repeatable Sub Section Inside Repeatable",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--add-repeatable-sub-section-inside-repeatable",
+      "title": "Acceptance/AIN-253",
+      "name": "Add Repeatable Sub Section Inside Repeatable",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--move-sub-section-to-another-parent-by-keyboard",
+      "title": "Acceptance/AIN-253",
+      "name": "Move Sub Section To Another Parent By Keyboard",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--move-sub-section-to-another-parent-by-keyboard",
+      "title": "Acceptance/AIN-253",
+      "name": "Move Sub Section To Another Parent By Keyboard",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--reorder-by-keyboard",
+      "title": "Acceptance/AIN-253",
+      "name": "Reorder By Keyboard",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--reorder-by-keyboard",
+      "title": "Acceptance/AIN-253",
+      "name": "Reorder By Keyboard",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--add-field-group",
+      "title": "Acceptance/AIN-253",
+      "name": "Add Field Group",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--add-field-group",
+      "title": "Acceptance/AIN-253",
+      "name": "Add Field Group",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--configure-table-columns-through-props-schema",
+      "title": "Acceptance/AIN-253",
+      "name": "Configure Table Columns Through Props Schema",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--configure-table-columns-through-props-schema",
+      "title": "Acceptance/AIN-253",
+      "name": "Configure Table Columns Through Props Schema",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--depth-limit-disables-add-sub-section-with-reason",
+      "title": "Acceptance/AIN-253",
+      "name": "Depth Limit Disables Add Sub Section With Reason",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--depth-limit-disables-add-sub-section-with-reason",
+      "title": "Acceptance/AIN-253",
+      "name": "Depth Limit Disables Add Sub Section With Reason",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--palette-shows-only-form-allowed-components-with-summaries",
+      "title": "Acceptance/AIN-253",
+      "name": "Palette Shows Only Form Allowed Components With Summaries",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--palette-shows-only-form-allowed-components-with-summaries",
+      "title": "Acceptance/AIN-253",
+      "name": "Palette Shows Only Form Allowed Components With Summaries",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--remove-section-with-data-lists-values-and-names-who-is-told",
+      "title": "Acceptance/AIN-253",
+      "name": "Remove Section With Data Lists Values And Names Who Is Told",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--remove-section-with-data-lists-values-and-names-who-is-told",
+      "title": "Acceptance/AIN-253",
+      "name": "Remove Section With Data Lists Values And Names Who Is Told",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--remove-section-in-draft-has-no-notice",
+      "title": "Acceptance/AIN-253",
+      "name": "Remove Section In Draft Has No Notice",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--remove-section-in-draft-has-no-notice",
+      "title": "Acceptance/AIN-253",
+      "name": "Remove Section In Draft Has No Notice",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--protected-field-is-locked-with-reason",
+      "title": "Acceptance/AIN-253",
+      "name": "Protected Field Is Locked With Reason",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--protected-field-is-locked-with-reason",
+      "title": "Acceptance/AIN-253",
+      "name": "Protected Field Is Locked With Reason",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-proposal-opens-with-nothing-selected",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Proposal Opens With Nothing Selected",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-proposal-opens-with-nothing-selected",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Proposal Opens With Nothing Selected",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-accept-some",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Accept Some",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-accept-some",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Accept Some",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-accept-all-that-pass-checks",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Accept All That Pass Checks",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-accept-all-that-pass-checks",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Accept All That Pass Checks",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-reject",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Reject",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-reject",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Reject",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-stale-proposal-is-re-checked-not-applied",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Stale Proposal Is Re Checked Not Applied",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--ai-stale-proposal-is-re-checked-not-applied",
+      "title": "Acceptance/AIN-253",
+      "name": "AI Stale Proposal Is Re Checked Not Applied",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--no-template-permission",
+      "title": "Acceptance/AIN-253",
+      "name": "No Template Permission",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--no-template-permission",
+      "title": "Acceptance/AIN-253",
+      "name": "No Template Permission",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--submission-scope-never-touches-template",
+      "title": "Acceptance/AIN-253",
+      "name": "Submission Scope Never Touches Template",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--submission-scope-never-touches-template",
+      "title": "Acceptance/AIN-253",
+      "name": "Submission Scope Never Touches Template",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--publish-shows-who-is-not-affected",
+      "title": "Acceptance/AIN-253",
+      "name": "Publish Shows Who Is Not Affected",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--publish-shows-who-is-not-affected",
+      "title": "Acceptance/AIN-253",
+      "name": "Publish Shows Who Is Not Affected",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--stale-draft-409-re-checks-and-saves-on-new-revision",
+      "title": "Acceptance/AIN-253",
+      "name": "Stale Draft 409 Re Checks And Saves On New Revision",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--stale-draft-409-re-checks-and-saves-on-new-revision",
+      "title": "Acceptance/AIN-253",
+      "name": "Stale Draft 409 Re Checks And Saves On New Revision",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--submission-not-editable-shows-server-reason",
+      "title": "Acceptance/AIN-253",
+      "name": "Submission Not Editable Shows Server Reason",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--submission-not-editable-shows-server-reason",
+      "title": "Acceptance/AIN-253",
+      "name": "Submission Not Editable Shows Server Reason",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--preview-422-names-change-number-and-fix",
+      "title": "Acceptance/AIN-253",
+      "name": "Preview 422 Names Change Number And Fix",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--preview-422-names-change-number-and-fix",
+      "title": "Acceptance/AIN-253",
+      "name": "Preview 422 Names Change Number And Fix",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--save-failed-retry-reuses-operation-id",
+      "title": "Acceptance/AIN-253",
+      "name": "Save Failed Retry Reuses Operation Id",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--save-failed-retry-reuses-operation-id",
+      "title": "Acceptance/AIN-253",
+      "name": "Save Failed Retry Reuses Operation Id",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--leave-with-unsaved-changes-guard",
+      "title": "Acceptance/AIN-253",
+      "name": "Leave With Unsaved Changes Guard",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--leave-with-unsaved-changes-guard",
+      "title": "Acceptance/AIN-253",
+      "name": "Leave With Unsaved Changes Guard",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--technical-details-closed-for-broker-open-for-form-admin",
+      "title": "Acceptance/AIN-253",
+      "name": "Technical Details Closed For Broker Open For Form Admin",
+      "width": 1280,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    },
+    {
+      "id": "acceptance-ain-253--technical-details-closed-for-broker-open-for-form-admin",
+      "title": "Acceptance/AIN-253",
+      "name": "Technical Details Closed For Broker Open For Form Admin",
+      "width": 375,
+      "passed": true,
+      "errors": [],
+      "warnings": [],
+      "blocked": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap",
+        "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block"
+      ]
+    }
+  ]
+}
