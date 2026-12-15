@@ -1,0 +1,150 @@
+{
+  "objective": "Complete AIN-574 and AIN-253, retaining required dependencies and discovered AIN-577.",
+  "sprint": 37,
+  "required": {
+    "AIN-574": "Additive tenant-authorized previews, protection, publish counts and atomic staged AI save; API85/86.",
+    "AIN-253": "Nested XDS editor, registry configuration, keyboard editing, AI review, preview, save/publish/reset/promote, same-session fill and evidence; UI66.",
+    "AIN-577": "Discovered nested initial-value bug: preserve valid nested values atomically, reject invalid input, activate new template without mutating prior pins; API86.",
+    "AIN-247": "Required schema operation, preview, protection and component registry foundation.",
+    "AIN-248": "Required submission shape pin and derivation foundation.",
+    "AIN-252": "Required Shape9 rendering and full schema response.",
+    "AIN-256": "Required XDS tree, diff and editor primitives.",
+    "AIN-257": "Required stored proposal generation, evidence and resolution.",
+    "AIN-263": "Required org/platform template defaults and publication context.",
+    "AIN-264": "Required immutable values and history infrastructure.",
+    "AIN-430": "Required released XDS/shared schema consumer integration."
+  },
+  "parent": "AIN-234; full parent delivery not claimed",
+  "excluded": {
+    "AIN-572": "Optional design followup, not a required dependency.",
+    "AIN-573": "Optional design followup, not a required dependency.",
+    "AIN-254": "Previously sprint-integrated history, preserved.",
+    "AIN-255": "Separate broader end-to-end outcome, not silently closed.",
+    "AIN-215": "Done; owner says Vercel is not a required gate. Release deployment belongs to AIN-402."
+  },
+  "api": {
+    "prs": [
+      85,
+      86
+    ],
+    "head": "b2e5b4083d569a4ce301ab1880b3e65c2e7dd58c",
+    "merge": "139e44b907f6cc2f6024bb2b6dd220e938d51f76",
+    "ci": "https://github.com/simeoncalixte/EnsuredAPI/actions/runs/47569064636",
+    "local": {
+      "check": "PASS",
+      "build": "PASS",
+      "realServiceTests": 119,
+      "suites": 16
+    },
+    "contract": "EnsuredAPI/docs/shape-editor-contract.md"
+  },
+  "ui": {
+    "pr": 66,
+    "status": "Sprint-integrated; all required CI including merge-gate passed; no skipped steps",
+    "check": "PASS",
+    "build": "PASS",
+    "unit": 72,
+    "form": 15,
+    "staticAcceptance": 2,
+    "xdsAudit": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "originalStories": 25,
+    "additionalStories": 8,
+    "widths": [
+      1280,
+      375
+    ],
+    "component": "EnsuredUI/src/Pages/Underwriting/shapeEditor",
+    "originalMapping": "EnsuredUI/test/acceptance/AIN-253/README.md",
+    "head": "af469c25e3d10bec6021b991f4151238cc2c1878",
+    "ci": "https://github.com/simeoncalixte/EnsuredUI/actions/runs/47570311163",
+    "editorRunsPassed": 66,
+    "hostRunsPassed": 22,
+    "hostWarnings": "3 pre-existing drawer-animation box-only warnings; no clipped text or controls",
+    "merge": "9772d049cd0bf13d666749f7582d5ffdf2701544"
+  },
+  "workspace": {
+    "check": "PASS",
+    "guards": 7,
+    "theme": "PASS",
+    "packagePolicy": "PASS",
+    "verifiedInstalledPackages": 32,
+    "registryArchives": 27,
+    "componentPolicy": "PASS"
+  },
+  "visual": {
+    "before": [
+      "11032",
+      "11033",
+      "11034",
+      "11035"
+    ],
+    "theme": "dark",
+    "zoom": "100%",
+    "height": 900,
+    "widths": [
+      1280,
+      375
+    ],
+    "scroll": "top; full-page capture",
+    "fixtures": "Synthetic, no private account data",
+    "finalAfter": [
+      {
+        "id": "11070",
+        "filename": "After-af469c2-pages-insurer-dashboard-line-of-business-templates--default-1280.png",
+        "sha256": "c37bbd488cde457021d1e4e95666283f21df37be94eb52043d0b13f664b4a6c7",
+        "verified": true
+      },
+      {
+        "id": "11071",
+        "filename": "After-af469c2-pages-insurer-dashboard-line-of-business-templates--default-375.png",
+        "sha256": "2dd07d745de2590bc63872403aa0f7fe2d293632584259a53065a3c1a187cb48",
+        "verified": true
+      },
+      {
+        "id": "11072",
+        "filename": "After-af469c2-pages-underwriting-submission-form-shape-form--edit-submitted-1280.png",
+        "sha256": "bf112ab518a93eb4ef64cfae2014acb5bb58bdd493e79daebdfe45b08cb87fd4",
+        "verified": true
+      },
+      {
+        "id": "11073",
+        "filename": "After-af469c2-pages-underwriting-submission-form-shape-form--edit-submitted-375.png",
+        "sha256": "1040547dbad3c705504dc7f43a174060538fc685e749a4d3976b52ab5dc53e67",
+        "verified": true
+      },
+      {
+        "id": "11074",
+        "filename": "After-af469c2-pages-underwriting-shape-editor--proposal-preview-does-not-accept-1280.png",
+        "sha256": "18579de4a6c1ec31af182dbf6a7c3e51a3552e17c85e41fe8056f013a50d7c2e",
+        "verified": true
+      },
+      {
+        "id": "11075",
+        "filename": "After-af469c2-pages-underwriting-shape-editor--proposal-preview-does-not-accept-375.png",
+        "sha256": "d967e7223fdc60a77f6f32274a1848b4369fa19938ea2479703e165e2d7e88c3",
+        "verified": true
+      },
+      {
+        "id": "11076",
+        "filename": "After-af469c2-pages-underwriting-shape-editor--accept-then-fill-nested-section-1280.png",
+        "sha256": "dfa70cef7222b4a6ab6f65d94a4d5f737031a0e1a1583e7b63bddc72ed9ffce8",
+        "verified": true
+      },
+      {
+        "id": "11077",
+        "filename": "After-af469c2-pages-underwriting-shape-editor--accept-then-fill-nested-section-375.png",
+        "sha256": "59f7bc02a98fb0608f6f6c2cf26dbf8a1e1300de6799558579fa9eb961634a7f",
+        "verified": true
+      }
+    ],
+    "review": "Readable final desktop/narrow host and AI preview/fill captures reviewed; original Before retained. Attachment content byte-verified."
+  },
+  "deployment": {
+    "migrationRequired": false,
+    "applicationDeployed": false,
+    "status": "Separate release authority; aggregate sprint PRs remain draft."
+  }
+}

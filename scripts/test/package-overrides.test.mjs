@@ -32,3 +32,38 @@ test('rejects a same-version source link even when its lock claims a registry ar
     assert.match(checkConsumer(app).join('\n'), /local lockfile/);
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
+
+test('accepts only a private package inside the consumer\'s own packages directory', () => {
+  const root = mkdtempSync(path.join(tmpdir(), 'own-package-'));
+  const app = path.join(root, 'app');
+  const name = '@simeoncalixte/own';
+  const write = (file, value) => { mkdirSync(path.dirname(file), { recursive: true }); writeFileSync(file, JSON.stringify(value)); };
+  const use = (spec, resolved) => {
+    write(path.join(app, 'package.json'), { dependencies: { [name]: spec } });
+    write(path.join(app, 'package-lock.json'), { packages: { '': { dependencies: { [name]: spec } }, [`node_modules/${name}`]: { resolved, link: true } } });
+  };
+  try {
+    write(path.join(app, 'packages/own/package.json'), { name, private: true });
+    write(path.join(root, 'outside/package.json'), { name, private: true });
+    use('file:packages/own', 'packages/own');
+    assert.deepEqual(checkConsumer(app), []);
+    assert.match(checkConsumer(app, true).join('\n'), /not installed from/);
+    mkdirSync(path.join(app, 'node_modules/@simeoncalixte'), { recursive: true });
+    const target = path.join(app, 'node_modules', name);
+    symlinkSync(path.join(app, 'packages/own'), target, 'dir');
+    assert.deepEqual(checkConsumer(app, true), []);
+    rmSync(target);
+    symlinkSync(path.join(root, 'outside'), target, 'dir');
+    assert.match(checkConsumer(app, true).join('\n'), /not installed from/);
+    use('file:packages/own', '../outside');
+    assert.match(checkConsumer(app).join('\n'), /local dependency/);
+    use('file:packages/../../outside', '../outside');
+    assert.match(checkConsumer(app).join('\n'), /local dependency/);
+    symlinkSync(path.join(root, 'outside'), path.join(app, 'packages/linked'), 'dir');
+    use('file:packages/linked', 'packages/linked');
+    assert.match(checkConsumer(app).join('\n'), /local dependency/);
+    write(path.join(app, 'packages/own/package.json'), { name });
+    use('file:packages/own', 'packages/own');
+    assert.match(checkConsumer(app).join('\n'), /local dependency/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});

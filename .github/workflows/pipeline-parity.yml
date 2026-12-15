@@ -49,3 +49,13 @@ jobs:
         with:
           name: pipeline-parity-evidence
           path: pipeline-parity-evidence.log
+
+  merge-gate:
+    if: always()
+    needs: [release-parity]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require successful release verification
+        env:
+          VERIFICATION_RESULT: ${{ needs.release-parity.result }}
+        run: test "$VERIFICATION_RESULT" = success
