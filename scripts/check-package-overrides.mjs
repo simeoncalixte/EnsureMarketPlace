@@ -4,6 +4,17 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const json = file => JSON.parse(readFileSync(file, 'utf8'));
 const privateName = name => name.startsWith('@ensured/') || name.startsWith('@simeoncalixte/');
+// A private package kept inside the consumer's own repository (EnsuredAPI/packages/ensured-fx, AIN-440)
+// is versioned with it and has no registry artifact. Anything outside that directory is still refused.
+function ownPackage(directory, spec, entry) {
+  if (!spec.startsWith('file:')) return null;
+  const relative = path.posix.normalize(spec.slice('file:'.length));
+  if (!/^packages\/[^/]+$/.test(relative) || !entry?.link || entry.resolved !== relative) return null;
+  const target = path.join(directory, relative);
+  const manifest = path.join(target, 'package.json');
+  if (!existsSync(manifest) || json(manifest).private !== true) return null;
+  return realpathSync(target) === path.join(realpathSync(directory), relative) ? realpathSync(target) : null;
+}
 export function checkConsumer(directory, installed = false) {
   const errors = [];
   const metadata = json(path.join(directory, 'package.json'));
@@ -12,6 +23,12 @@ export function checkConsumer(directory, installed = false) {
   const dependencies = { ...metadata.dependencies, ...metadata.devDependencies, ...metadata.optionalDependencies };
   for (const [name, spec] of Object.entries(dependencies).filter(([name]) => privateName(name))) {
     const entry = lock?.packages?.[`node_modules/${name}`];
+    const own = ownPackage(directory, spec, entry);
+    if (own) {
+      const target = path.join(directory, 'node_modules', name);
+      if (installed && (!existsSync(target) || realpathSync(target) !== own)) errors.push(`${name}: not installed from ${spec}`);
+      continue;
+    }
     if (!entry) errors.push(`${name}: missing locked registry artifact`);
     else if (!entry.integrity || !entry.resolved?.startsWith('https://npm.pkg.github.com/')) errors.push(`${name}: missing registry URL or integrity`);
     if (lock) {
